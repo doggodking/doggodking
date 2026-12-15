@@ -45,7 +45,7 @@ flowchart LR
     AG["🤖 Agents<br/>Claude · Codex · Gemini"]
     PJ[("🗂️ Projects")]
     DH["🏠 doghouse<br/>own bot identity · scoped access"]
-    OX["📚 onyx<br/>team docs via MCP"]
+    OX["📚 onyx<br/>team knowledge base"]
 
     ME -- "sets the rules" --> FB
     ME -- "gives goals" --> AG
@@ -53,12 +53,12 @@ flowchart LR
     AG -- "work in" --> PJ
     AG -- "write to GitHub through" --> DH
     DH --> PJ
-    AG -- "look up & update docs" --> OX
+    AG -- "read & record knowledge" --> OX
 ```
 
 ### 📘 fetchbook — one agent setup for every project
 
-**Problem.** Every project kept its own agent instructions. They drifted apart, a fix made in one project never reached the others, and each new project started from zero.  
+**Problem.** Every project kept its own agent instructions. They drifted apart, a fix made in one project didn't carry over to the others, and each new project started from zero.  
 **What I built.** A central repository that defines *how agents work* — rules, skills, automatic hooks, PR review and CI — and keeps every project up to date by opening an update PR in each one.
 
 - **Right guidance at the right time** — instead of one giant instruction file, agents load only what applies to the task in front of them.
@@ -71,20 +71,23 @@ flowchart LR
 
 > 프로젝트마다 따로 관리하던 에이전트 지침이 서로 어긋나고, 한 곳의 개선이 다른 곳에 전해지지 않던 문제를 풀었습니다. 규칙·스킬·자동 훅·PR 리뷰·CI를 한 곳에서 정의하고 모든 프로젝트에 업데이트 PR로 맞춥니다. 새 프로젝트도 첫날부터 같은 환경에서 시작하고, 한 번 고친 것이 모든 프로젝트에 반영됩니다.
 
-### 🏠 doghouse — accountable, permission-scoped agents
-> 에이전트마다 자기 이름과 최소 권한으로 일하게 하는 장치입니다.
+### 🏠 doghouse — agent identity, permissions and CI runners
+> 에이전트마다 자기 봇 이름과 필요한 만큼의 권한으로 GitHub에 기록을 남기게 하고, CI 러너를 운영합니다.
 
 - **Every agent has its own bot identity** — issues, PRs and reviews show exactly which agent did what, instead of everything appearing under my account.  
   <img src="https://avatars.githubusercontent.com/in/5342015?v=4&s=40" width="20" alt=""> dogclaude &nbsp; <img src="https://avatars.githubusercontent.com/in/5221820?v=4&s=40" width="20" alt=""> dogcodex &nbsp; <img src="https://avatars.githubusercontent.com/in/5234490?v=4&s=40" width="20" alt=""> doggemini &nbsp; <img src="https://avatars.githubusercontent.com/in/5341800?v=4&s=40" width="20" alt=""> macstudio-agent
 - **Least privilege** — each write gets a short-lived permission limited to one project and only the access it asked for.
-- **Always-on CI on a Mac Studio** — when the monthly hosted CI minutes ran out, I measured where the time went and re-routed jobs between the Mac Studio and GitHub's runners, so work keeps moving even when one side is unavailable.
+- **CI that doesn't stall** — jobs run on an always-on Mac Studio as well as GitHub's hosted runners. Each job is assigned by kind, and most can fall back to the other side when one is unavailable.
 
-### 📚 onyx — team knowledge that agents can use
-> 노션을 대체하는 자체 문서 검색 서버. 에이전트가 MCP로 업무 문서를 찾고, 읽고, 고칩니다.
+### 📚 onyx — a team knowledge base that agents read and write
+> 팀원 각자의 에이전트가 함께 쓰는 업무 지식 저장소입니다. 에이전트는 여기서 근거를 찾아 답하고, 처리한 일을 다시 기록해 다음 에이전트가 이어받게 합니다.
 
-- **Replaced Notion** with a self-hosted document search; agents search, read and update work documents through a **custom MCP server**.
-- **Safe for agents to write** — conflicting edits are rejected instead of silently overwritten, links survive when documents move, and changes become searchable within a minute.
-- **Shared as a Claude plugin**, so teammates using Claude get the same document-handling skills.
+Built on the open-source [Onyx](https://github.com/onyx-dot-app/onyx) search platform and connected to each teammate's agent through a custom MCP server.
+
+- **Answers grounded in team documents** — asked about an internal topic, the agent searches procedures, wiki pages, past tickets and team notes, answers with the source, and says so when nothing is found instead of guessing.
+- **Each inquiry leaves a worklog** — while handling a support inquiry, the agent records the related tickets, the documents it referred to, what it checked and asked, and what is left. The next agent that picks up the inquiry, or a similar one, continues from that one document.
+- **Past cases are reused** — before handling a new inquiry, the agent looks up the procedure and similar past inquiries, and can trace an ID or error message through attachments of earlier inquiries.
+- **Same way of working for everyone** — instructions and task skills (worklogs, reply drafts, notices, glossary) are distributed as one Claude plugin, so every teammate's agent records knowledge in the same form.
 
 ---
 
@@ -95,7 +98,7 @@ Side projects where agents did most of the implementation on top of this setup, 
 
 | Project | What it is | Stack |
 |---|---|---|
-| **SocialBack** | Backs up social media posts and media to your own PC. Now being rebuilt from a desktop app into a local server with a browser UI | Python · FastAPI · React · TypeScript |
+| **SocialBack** | Backs up social media posts and media to your own PC | Python · FastAPI · React · TypeScript |
 | **Doloc City** | Fan guide & community site for the game *Doloc Town* — game data extracted automatically and shown in 9 languages, with a map and a farm-layout simulator | Python · JavaScript |
 | **ComfyUI-Wildcard-Pipeline-i18n** | Korean translation add-on for a ComfyUI extension that keeps working when the original is updated | Python · JavaScript |
 | **character-voice-tts** | Hands-on comparison of local voice-cloning TTS models for recreating a character's voice | Python · GPT-SoVITS · Fish Audio |
@@ -133,7 +136,6 @@ Side projects where agents did most of the implementation on top of this setup, 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
 ### 🗃️ Database & Storage
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
@@ -152,6 +154,7 @@ Side projects where agents did most of the implementation on top of this setup, 
 ![FigJam](https://img.shields.io/badge/FigJam-8E44AD?logo=figma&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white)
 ![Notion AI](https://img.shields.io/badge/Notion%20AI-000000?logo=notion&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
 ## 🧰 Version Control & Collaboration
 
@@ -176,14 +179,11 @@ Side projects where agents did most of the implementation on top of this setup, 
 - 🤖 Making multi-agent development dependable — shared rules, cross-model review and clear accountability
   > 여러 에이전트가 함께 개발해도 믿을 수 있도록 공통 규칙, 교차 리뷰, 책임 구분을 다듬고 있어요.
 
-- 📚 Giving agents access to real team knowledge through MCP
-  > MCP로 에이전트가 실제 업무 지식을 찾아 쓰게 하는 일을 하고 있어요.
+- 📚 Building a team knowledge base that agents both read from and write to
+  > 에이전트가 근거로 읽고, 처리한 일을 다시 기록하는 팀 지식 저장소를 만들고 있어요.
 
 - 🧪 Experimenting with local AI — voice-cloning TTS and ComfyUI image workflows
   > 로컬 AI(음성 복제 TTS, ComfyUI 이미지 워크플로)를 실험하고 있어요.
-
-- 📱 Still a mobile developer at heart — Flutter architecture & [**RoyalDartBone**](https://github.com/doggodking/royal-dart-bone) Dart snippets
-  > 모바일 개발자로서 Flutter 구조 설계와 Dart 코드 모음집도 이어가고 있습니다.
 
 ---
 
