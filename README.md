@@ -83,22 +83,26 @@ flowchart LR
   > **에이전트마다 자기 봇 계정** — 모든 기록이 제 계정으로 남는 대신, 이슈·PR·리뷰마다 어느 에이전트가 무엇을 했는지 정확히 드러납니다.
 - **Least privilege** — each write gets a short-lived permission limited to one project and only the access it asked for.
   > **최소 권한** — 쓰기 작업마다 한 프로젝트, 요청한 권한으로만 제한된 단기 권한을 발급합니다.
-- **CI that doesn't stall** — jobs run on an always-on Mac Studio as well as GitHub's hosted runners. Each job is assigned by kind, and most can fall back to the other side when one is unavailable.
-  > **멈추지 않는 CI** — 작업은 GitHub 호스팅 러너와 상시 켜져 있는 Mac Studio에서 돕니다. 작업 종류에 따라 러너를 배정하고, 한쪽을 쓸 수 없으면 대부분의 작업이 다른 쪽으로 넘어갑니다.
+- **CI that doesn't stall** — jobs run on both self-hosted and GitHub-hosted runners. Each job is assigned by kind, and most can fall back to the other side when one is unavailable.
+  > **멈추지 않는 CI** — 작업은 자체 러너와 GitHub 호스팅 러너 양쪽에서 돕니다. 작업 종류에 따라 러너를 배정하고, 한쪽을 쓸 수 없으면 대부분의 작업이 다른 쪽으로 넘어갑니다.
 
-### 📚 onyx — a team knowledge base that agents read and write
+### 📚 onyx — shared knowledge that every teammate's agent can use
 
-Built on the open-source [Onyx](https://github.com/onyx-dot-app/onyx) search platform and connected to each teammate's agent through a custom MCP server.
-> 오픈소스 검색 플랫폼 Onyx를 기반으로 만들었고, 팀원 각자의 에이전트와 커스텀 MCP 서버로 연결됩니다.
+**Problem.** A team's knowledge is scattered across wikis, chat threads and documents. Each person's agent starts without it, and whatever one agent figures out is lost when the session ends.
+> **문제.** 팀의 지식은 위키, 대화, 문서 곳곳에 흩어져 있습니다. 팀원 각자의 에이전트는 그 지식 없이 일을 시작하고, 한 에이전트가 알아낸 것은 세션이 끝나면 사라집니다.
 
-- **Answers grounded in team documents** — asked about an internal topic, the agent searches procedures, wiki pages, past tickets and team notes, answers with the source, and says so when nothing is found instead of guessing.
-  > **팀 문서에 근거한 답변** — 사내 내용을 물으면 에이전트가 처리 절차, 위키, 지난 티켓, 팀 기록을 검색해 출처와 함께 답하고, 근거가 없으면 추측하지 않고 없다고 말합니다.
-- **Each inquiry leaves a worklog** — while handling a support inquiry, the agent records the related tickets, the documents it referred to, what it checked and asked, and what is left. The next agent that picks up the inquiry, or a similar one, continues from that one document.
-  > **문의마다 업무 일지** — 문의를 처리하는 동안 에이전트가 관련 티켓, 참조한 문서, 확인하고 물어본 것, 남은 일을 기록합니다. 그 문의나 비슷한 문의를 다음에 맡는 에이전트는 이 문서 하나로 이어서 일합니다.
-- **Past cases are reused** — before handling a new inquiry, the agent looks up the procedure and similar past inquiries, and can trace an ID or error message through attachments of earlier inquiries.
-  > **지난 사례 재활용** — 새 문의를 처리하기 전에 처리 절차와 비슷한 지난 문의를 찾아보고, ID나 오류 문구가 이전 문의의 첨부에도 있는지 추적할 수 있습니다.
-- **Same way of working for everyone** — instructions and task skills (worklogs, reply drafts, notices, glossary) are distributed as one Claude plugin, so every teammate's agent records knowledge in the same form.
-  > **모두 같은 방식으로** — 지침과 작업별 스킬(업무 일지, 회신 초안, 공지, 용어 사전)을 Claude 플러그인 하나로 배포해, 팀원 누구의 에이전트든 같은 형식으로 지식을 기록합니다.
+**What I built.** A self-hosted knowledge base on the open-source [Onyx](https://github.com/onyx-dot-app/onyx) search platform. Every teammate's agent connects to it through a custom MCP server.
+> **만든 것.** 오픈소스 검색 플랫폼 Onyx 위에 직접 운영하는 지식 저장소입니다. 팀원 누구의 에이전트든 커스텀 MCP 서버로 연결됩니다.
+
+- **Read** — agents answer from the team's own documents and cite them, and say so when nothing is found instead of guessing.
+  > **읽기** — 에이전트는 팀 문서를 근거로 출처와 함께 답하고, 근거가 없으면 추측하지 않고 없다고 말합니다.
+- **Write back** — what an agent learns while working is saved back as a document, so the next agent, whoever's it is, continues from there.
+  > **다시 쓰기** — 에이전트가 일하며 알게 된 것을 문서로 다시 저장해, 누구의 에이전트든 다음 에이전트가 거기서 이어서 일합니다.
+- **Same format for everyone** — instructions and skills ship as one plugin, so every agent records knowledge in the same shape and it stays searchable.
+  > **모두 같은 형식** — 지침과 스킬을 플러그인 하나로 배포해, 모든 에이전트가 같은 형식으로 기록하고 그 기록이 계속 검색됩니다.
+
+**Result.** Knowledge builds up across people and sessions instead of disappearing, and it works the same for any kind of team work.
+> **결과.** 지식이 사람과 세션을 넘어 쌓이고, 어떤 업무에서든 같은 방식으로 쓸 수 있습니다.
 
 ---
 
