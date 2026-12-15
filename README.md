@@ -13,11 +13,8 @@
 
 ---
 
-Hi there! I'm a mobile developer (iOS · Flutter) who builds **development workflows where AI agents do the hands-on work** — and where that work stays consistent, reviewable and safe.  
-I'm currently working on **NAVER** projects.
-
-> iOS · Flutter 모바일 개발자로 일해 왔고, 지금은 **AI 에이전트가 실제 개발을 맡는 작업 환경**을 만들고 있습니다. 에이전트가 일관되게, 검토 가능하게, 안전하게 일하도록 하는 것이 목표입니다.  
-> 현재 **NAVER** 프로젝트를 수행하고 있습니다.
+Hi there! I'm a mobile developer (iOS · Flutter) who builds **development workflows where AI agents do the hands-on work** — and where that work stays consistent, reviewable and safe. I'm currently working on **NAVER** projects.
+> 안녕하세요! iOS · Flutter 모바일 개발자로, **AI 에이전트가 실제 개발을 맡는 작업 환경**을 만들고 있습니다. 에이전트의 작업이 일관되고, 검토 가능하고, 안전하게 이루어지도록 하는 것이 목표입니다. 현재 **NAVER** 프로젝트를 수행하고 있습니다.
 
 ---
 
@@ -32,11 +29,11 @@ He may look lazy and spaced out, but when it comes to code, he works with divine
 
 ## 🤖 Working with AI Agents
 
-Getting one AI agent to write code is easy. Getting **several agents (Claude · Codex · Gemini) to work across many projects** — following the same rules, checking each other's work, and never stepping outside their permissions — is an engineering problem.  
-In my own GitHub organization, [**doggodking-company**](https://github.com/doggodking-company), I built the setup that solves it. I set goals and make the decisions; agents plan, implement, open PRs and review.
+Getting one AI agent to write code is easy. Getting **several agents (Claude · Codex · Gemini) to work across many projects** — following the same rules, checking each other's work, and never stepping outside their permissions — is an engineering problem.
+> 에이전트 하나에게 코드를 쓰게 하는 것은 쉽습니다. **여러 에이전트(Claude · Codex · Gemini)가 여러 프로젝트에서** 같은 규칙을 따르고, 서로의 작업을 검토하고, 권한 밖으로 나가지 않게 하는 것은 설계가 필요한 문제입니다.
 
-> 에이전트 하나에게 코드를 쓰게 하는 것은 쉽습니다. 여러 에이전트가 여러 프로젝트에서 같은 규칙을 따르고, 서로의 작업을 검토하고, 권한 밖으로 나가지 않게 하는 것은 설계가 필요한 문제입니다.  
-> 개인 조직 doggodking-company에서 이 문제를 푸는 환경을 직접 만들어 운영하고 있습니다. 저는 목표와 결정을, 에이전트는 구현·PR·리뷰를 맡습니다.
+In my own GitHub organization, [**doggodking-company**](https://github.com/doggodking-company), I built the setup that solves it. I set goals and make the decisions; agents plan, implement, open PRs and review.
+> 개인 GitHub 조직 **doggodking-company**에서 이 문제를 푸는 환경을 직접 만들었습니다. 저는 목표를 정하고 결정을 내리며, 에이전트는 계획·구현·PR·리뷰를 맡습니다.
 
 ```mermaid
 flowchart LR
@@ -58,51 +55,91 @@ flowchart LR
 
 ### 📘 fetchbook — one agent setup for every project
 
-**Problem.** Every project kept its own agent instructions. They drifted apart, a fix made in one project didn't carry over to the others, and each new project started from zero.  
+**Problem.** Every project kept its own agent instructions. They drifted apart, a fix made in one project didn't carry over to the others, and each new project started from zero.
+> **문제.** 프로젝트마다 에이전트 지침을 따로 관리했습니다. 지침은 서로 어긋났고, 한 프로젝트에서 고친 것이 다른 프로젝트에 이어지지 않았으며, 새 프로젝트는 매번 처음부터 시작했습니다.
+
 **What I built.** A central repository that defines *how agents work* — rules, skills, automatic hooks, PR review and CI — and keeps every project up to date by opening an update PR in each one.
+> **만든 것.** 규칙·스킬·자동 훅·PR 리뷰·CI 등 *에이전트가 일하는 방식*을 한 곳에서 정의하고, 프로젝트마다 업데이트 PR을 열어 모든 프로젝트를 최신 상태로 맞추는 저장소입니다.
 
 - **Right guidance at the right time** — instead of one giant instruction file, agents load only what applies to the task in front of them.
+  > **필요한 때 필요한 지침만** — 거대한 지침 파일 하나 대신, 에이전트는 지금 하는 작업에 해당하는 지침만 불러옵니다.
 - **Goal first** — before starting, an agent restates the goal and confirms it with me, so work doesn't drift.
+  > **목표 먼저** — 작업을 시작하기 전에 에이전트가 목표를 다시 정리해 저와 확인하므로, 작업이 엇나가지 않습니다.
 - **Proven skills over home-made ones** — general know-how comes from well-maintained public skills; each project keeps only its own domain knowledge.
+  > **검증된 스킬 우선** — 일반적인 작업 방법은 잘 관리되는 공개 스킬을 쓰고, 각 프로젝트에는 그 프로젝트만의 지식만 둡니다.
 - **Cross-model review** — PRs are reviewed automatically by other AI models too, not only by the one that wrote them.
+  > **교차 모델 리뷰** — PR은 작성한 모델뿐 아니라 다른 AI 모델도 자동으로 리뷰합니다.
 - **Decisions written down** — each decision is recorded with its reason, so agents don't reopen settled questions.
+  > **결정 기록** — 모든 결정을 이유와 함께 기록해, 에이전트가 이미 정해진 문제를 다시 꺼내지 않게 합니다.
 
 **Result.** A new project gets the same working setup on day one, and an improvement made once reaches every project.
-
-> 프로젝트마다 따로 관리하던 에이전트 지침이 서로 어긋나고, 한 곳의 개선이 다른 곳에 전해지지 않던 문제를 풀었습니다. 규칙·스킬·자동 훅·PR 리뷰·CI를 한 곳에서 정의하고 모든 프로젝트에 업데이트 PR로 맞춥니다. 새 프로젝트도 첫날부터 같은 환경에서 시작하고, 한 번 고친 것이 모든 프로젝트에 반영됩니다.
+> **결과.** 새 프로젝트도 첫날부터 같은 작업 환경을 갖추고, 한 번 개선한 것이 모든 프로젝트에 반영됩니다.
 
 ### 🏠 doghouse — agent identity, permissions and CI runners
-> 에이전트마다 자기 봇 이름과 필요한 만큼의 권한으로 GitHub에 기록을 남기게 하고, CI 러너를 운영합니다.
 
-- **Every agent has its own bot identity** — issues, PRs and reviews show exactly which agent did what, instead of everything appearing under my account.  
+- **Every agent has its own bot identity** — issues, PRs and reviews show exactly which agent did what, instead of everything appearing under my account.
+  > **에이전트마다 자기 봇 계정** — 모든 기록이 제 계정으로 남는 대신, 이슈·PR·리뷰마다 어느 에이전트가 무엇을 했는지 정확히 드러납니다.
+
   <img src="https://avatars.githubusercontent.com/in/5342015?v=4&s=40" width="20" alt=""> dogclaude &nbsp; <img src="https://avatars.githubusercontent.com/in/5221820?v=4&s=40" width="20" alt=""> dogcodex &nbsp; <img src="https://avatars.githubusercontent.com/in/5234490?v=4&s=40" width="20" alt=""> doggemini &nbsp; <img src="https://avatars.githubusercontent.com/in/5341800?v=4&s=40" width="20" alt=""> macstudio-agent
 - **Least privilege** — each write gets a short-lived permission limited to one project and only the access it asked for.
+  > **최소 권한** — 쓰기 작업마다 한 프로젝트, 요청한 권한으로만 제한된 단기 권한을 발급합니다.
 - **CI that doesn't stall** — jobs run on an always-on Mac Studio as well as GitHub's hosted runners. Each job is assigned by kind, and most can fall back to the other side when one is unavailable.
+  > **멈추지 않는 CI** — 작업은 GitHub 호스팅 러너와 상시 켜져 있는 Mac Studio에서 돕니다. 작업 종류에 따라 러너를 배정하고, 한쪽을 쓸 수 없으면 대부분의 작업이 다른 쪽으로 넘어갑니다.
 
 ### 📚 onyx — a team knowledge base that agents read and write
-> 팀원 각자의 에이전트가 함께 쓰는 업무 지식 저장소입니다. 에이전트는 여기서 근거를 찾아 답하고, 처리한 일을 다시 기록해 다음 에이전트가 이어받게 합니다.
 
 Built on the open-source [Onyx](https://github.com/onyx-dot-app/onyx) search platform and connected to each teammate's agent through a custom MCP server.
+> 오픈소스 검색 플랫폼 Onyx를 기반으로 만들었고, 팀원 각자의 에이전트와 커스텀 MCP 서버로 연결됩니다.
 
 - **Answers grounded in team documents** — asked about an internal topic, the agent searches procedures, wiki pages, past tickets and team notes, answers with the source, and says so when nothing is found instead of guessing.
+  > **팀 문서에 근거한 답변** — 사내 내용을 물으면 에이전트가 처리 절차, 위키, 지난 티켓, 팀 기록을 검색해 출처와 함께 답하고, 근거가 없으면 추측하지 않고 없다고 말합니다.
 - **Each inquiry leaves a worklog** — while handling a support inquiry, the agent records the related tickets, the documents it referred to, what it checked and asked, and what is left. The next agent that picks up the inquiry, or a similar one, continues from that one document.
+  > **문의마다 업무 일지** — 문의를 처리하는 동안 에이전트가 관련 티켓, 참조한 문서, 확인하고 물어본 것, 남은 일을 기록합니다. 그 문의나 비슷한 문의를 다음에 맡는 에이전트는 이 문서 하나로 이어서 일합니다.
 - **Past cases are reused** — before handling a new inquiry, the agent looks up the procedure and similar past inquiries, and can trace an ID or error message through attachments of earlier inquiries.
+  > **지난 사례 재활용** — 새 문의를 처리하기 전에 처리 절차와 비슷한 지난 문의를 찾아보고, ID나 오류 문구가 이전 문의의 첨부에도 있는지 추적할 수 있습니다.
 - **Same way of working for everyone** — instructions and task skills (worklogs, reply drafts, notices, glossary) are distributed as one Claude plugin, so every teammate's agent records knowledge in the same form.
+  > **모두 같은 방식으로** — 지침과 작업별 스킬(업무 일지, 회신 초안, 공지, 용어 사전)을 Claude 플러그인 하나로 배포해, 팀원 누구의 에이전트든 같은 형식으로 지식을 기록합니다.
 
 ---
 
-## 🧩 Built This Way
+## 🧪 Featured Projects
 
-Side projects where agents did most of the implementation on top of this setup, while I owned requirements, design decisions and final acceptance.
-> 위 환경에서 에이전트가 구현을 맡고, 제가 요구사항·설계 결정·최종 확인을 맡은 프로젝트입니다.
+### Recent · GitHub <sub>(private)</sub>
+> 최근 프로젝트 · GitHub (비공개)
 
-| Project | What it is | Stack |
-|---|---|---|
-| **SocialBack** | Backs up social media posts and media to your own PC | Python · FastAPI · React · TypeScript |
-| **Doloc City** | Fan guide & community site for the game *Doloc Town* — game data extracted automatically and shown in 9 languages, with a map and a farm-layout simulator | Python · JavaScript |
-| **ComfyUI-Wildcard-Pipeline-i18n** | Korean translation add-on for a ComfyUI extension that keeps working when the original is updated | Python · JavaScript |
-| **character-voice-tts** | Hands-on comparison of local voice-cloning TTS models for recreating a character's voice | Python · GPT-SoVITS · Fish Audio |
-| **voice-collector** | Collects clean voice samples from videos to build TTS training data | Python |
+| Project | Description |
+|--------|-------------|
+| **fetchbook · doghouse** | Shared agent setup for every project — rules, review, bot identities and CI (see above)<br><sub>모든 프로젝트가 함께 쓰는 에이전트 작업 환경 — 규칙, 리뷰, 봇 계정, CI (위 설명 참고)</sub> |
+| **onyx** | Team knowledge base that agents read and write through MCP (see above)<br><sub>에이전트가 MCP로 읽고 기록하는 팀 지식 저장소 (위 설명 참고)</sub> |
+| **SocialBack** | Backs up social media posts and media to your own PC · Python · FastAPI · React<br><sub>소셜 미디어 게시물과 미디어를 내 PC에 백업하는 도구</sub> |
+| **Doloc City** | Fan guide & community site for the game *Doloc Town* — game data extracted automatically and shown in 9 languages, with a map and a farm-layout simulator · Python · JavaScript<br><sub>게임 *Doloc Town* 가이드·커뮤니티 사이트 — 게임 자료를 자동으로 추출해 9개 언어로 제공하고, 지도와 농장 배치 시뮬레이터를 갖춤</sub> |
+| **ComfyUI Workflows** | Image & video generation workflows built from Python code and verified by actually running them, plus a Korean translation add-on for a ComfyUI extension · Python<br><sub>Python 코드로 만들고 실제 실행으로 검증하는 이미지·영상 생성 워크플로, ComfyUI 확장의 한국어 번역 애드온</sub> |
+| **Member Point System** | Membership point management with an admin dashboard, automatic point expiration and Excel data migration · Next.js · TypeScript · Postgres<br><sub>관리자 대시보드, 포인트 자동 소멸, 엑셀 데이터 이전을 갖춘 멤버십 포인트 관리 시스템</sub> |
+
+### Career
+> 경력
+
+| Project | Description |
+|--------|-------------|
+| **NAVER** *(SocialApps · 3top)* | Ongoing · project details confidential<br><sub>진행 중 · 프로젝트 세부 내용 비공개</sub> |
+| **\*\*\*Log** | Automated log analysis, extraction and report generation *(details confidential)*<br><sub>로그 분석·추출·보고서 생성 자동화 (세부 내용 비공개)</sub> |
+| **r\*\*\*\*-api** | API design for review analysis automation *(details confidential)*<br><sub>리뷰 분석 자동화 API 설계 (세부 내용 비공개)</sub> |
+| **r\*\*\*-youtube** | Architecture design for YouTube review analysis automation *(details confidential)*<br><sub>YouTube 리뷰 분석 자동화 구조 설계 (세부 내용 비공개)</sub> |
+| **Hyundai AutoEver - Used Car App** | Native iOS app for used car listings, API and shared modules integration<br><sub>중고차 매물 네이티브 iOS 앱, API 및 공통 모듈 연동</sub> |
+| **ABC-MART / OTS / A-RT Apps / Grand-Stage App** | iOS hybrid app development with extensive web features<br><sub>웹 기능 비중이 큰 iOS 하이브리드 앱 개발</sub> |
+| **Olive Young Global App** | iOS hybrid app with multilingual support and global release workflow<br><sub>다국어를 지원하는 iOS 하이브리드 앱, 글로벌 출시 프로세스</sub> |
+| **W Shopping App** | Native video player + hybrid integration in shopping app<br><sub>쇼핑 앱의 네이티브 동영상 플레이어와 하이브리드 연동</sub> |
+| **Home&Shopping App** | Hybrid maintenance and full UI refactor for shopping platform<br><sub>쇼핑 플랫폼 하이브리드 유지보수 및 UI 전면 개편</sub> |
+| **TTA / Tota Subway App** | Native iOS app for subway complaints and real-time service<br><sub>지하철 민원·실시간 서비스 네이티브 iOS 앱</sub> |
+| **RentOK (SKT)** | Internal iOS app for rental management with full native UI/UX<br><sub>렌탈 관리용 사내 iOS 앱, 전체 네이티브 UI/UX</sub> |
+| **NimblerPad** | Architecture consulting for in-house iOS app<br><sub>사내 iOS 앱 구조 컨설팅</sub> |
+| **Seoul Metro (Beacon)** | iOS location-based app using subway beacon positioning<br><sub>지하철 비콘 측위를 이용한 iOS 위치 기반 앱</sub> |
+| **Homeplus 4.0 App** | Full redesign of iOS app with hybrid interface rebuild<br><sub>iOS 앱 전면 개편, 하이브리드 인터페이스 재구축</sub> |
+| **Homeplus Clickstream** | Custom iOS integration of marketing and tracking scripts<br><sub>마케팅·트래킹 스크립트의 iOS 맞춤 연동</sub> |
+| **Samsung Card Shopping App** | Native iOS app issue resolution and tech consulting<br><sub>네이티브 iOS 앱 이슈 해결 및 기술 컨설팅</sub> |
+| **RemoteCamPlus (SkyMobis)** | Native IP camera viewer app for SkyMobis U.S. branch<br><sub>SkyMobis 미국 지사용 네이티브 IP 카메라 뷰어 앱</sub> |
+| **EasyNetTouchHD** | IP camera viewer app for U.S. market (legacy)<br><sub>미국 시장용 IP 카메라 뷰어 앱 (레거시)</sub> |
+| **NVT Client (Durumi)** | iOS Onvif client paired with custom Android/Linux server stack<br><sub>자체 Android/Linux 서버와 연동하는 iOS Onvif 클라이언트</sub> |
 
 ---
 
@@ -124,13 +161,15 @@ Side projects where agents did most of the implementation on top of this setup, 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 
 ### 🧑‍💻 Shipped with AI assistance
-> Stacks I haven't formally studied, but have shipped real work on with agents.
+Stacks I haven't formally studied, but have shipped real work on with agents.
+> 정식으로 배우지는 않았지만, 에이전트와 함께 실제 결과물을 만들어 낸 스택입니다.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB)
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
@@ -187,33 +226,6 @@ Side projects where agents did most of the implementation on top of this setup, 
 
 ---
 
-## 🧪 Featured Projects (Career)
-> Projects I've contributed meaningfully to, both as lead and collaborator.
-
-| Project | Description |
-|--------|-------------|
-| **NAVER** *(SocialApps · 3top)* | Ongoing · project details confidential |
-| **\*\*\*Log** | Automated log analysis, extraction and report generation *(details confidential)* |
-| **r\*\*\*\*-api** | API design for review analysis automation *(details confidential)* |
-| **r\*\*\*-youtube** | Architecture design for YouTube review analysis automation *(details confidential)* |
-| **Hyundai AutoEver - Used Car App** | Native iOS app for used car listings, API and shared modules integration |
-| **ABC-MART / OTS / A-RT Apps / Grand-Stage App** | iOS hybrid app development with extensive web features |
-| **Olive Young Global App** | iOS hybrid app with multilingual support and global release workflow |
-| **W Shopping App** | Native video player + hybrid integration in shopping app |
-| **Home&Shopping App** | Hybrid maintenance and full UI refactor for shopping platform |
-| **TTA / Tota Subway App** | Native iOS app for subway complaints and real-time service |
-| **RentOK (SKT)** | Internal iOS app for rental management with full native UI/UX |
-| **NimblerPad** | Architecture consulting for in-house iOS app |
-| **Seoul Metro (Beacon)** | iOS location-based app using subway beacon positioning |
-| **Homeplus 4.0 App** | Full redesign of iOS app with hybrid interface rebuild |
-| **Homeplus Clickstream** | Custom iOS integration of marketing and tracking scripts |
-| **Samsung Card Shopping App** | Native iOS app issue resolution and tech consulting |
-| **RemoteCamPlus (SkyMobis)** | Native IP camera viewer app for SkyMobis U.S. branch |
-| **EasyNetTouchHD** | IP camera viewer app for U.S. market (legacy) |
-| **NVT Client (Durumi)** | iOS Onvif client paired with custom Android/Linux server stack |
-
----
-
 ## 🔗 Repositories
 
 **Public**
@@ -221,7 +233,8 @@ Side projects where agents did most of the implementation on top of this setup, 
 - [**search_image**](https://github.com/doggodking/search_image) — Dart
 - [**console-noise-docs**](https://github.com/doggodking/console-noise-docs) — docs
 
-The agent setup and side projects above live in the private organization [**doggodking-company**](https://github.com/doggodking-company).
+The agent setup and recent projects above are in private repositories, mostly in the organization [**doggodking-company**](https://github.com/doggodking-company).
+> 위의 에이전트 작업 환경과 최근 프로젝트는 비공개 저장소에 있으며, 대부분 **doggodking-company** 조직에 있습니다.
 
 ---
 
@@ -229,6 +242,7 @@ The agent setup and side projects above live in the private organization [**dogg
 
 Feel free to reach me via:
 - GitHub Issues or Discussions
+> GitHub Issues나 Discussions로 편하게 연락 주세요.
 
 <!-- 방문자 수 카운터 -->
 ![Visitor Count](https://komarev.com/ghpvc/?username=doggodking&color=blue)
