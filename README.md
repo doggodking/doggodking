@@ -6,7 +6,7 @@
 <p align="center"><i>가만히 있으면 도태된다. 앞으로 나아가지 않으면 뒤처질 뿐이다.</i></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Currently-NAVER-03C75A?logo=naver&logoColor=white" alt="Currently at NAVER">
+  <img src="https://img.shields.io/badge/Currently-NAVER%20projects-03C75A?logo=naver&logoColor=white" alt="Currently on NAVER projects">
   <img src="https://img.shields.io/badge/Role-Agent%20Harness%20Engineer-CC785C" alt="Agent Harness Engineer">
   <img src="https://img.shields.io/badge/Background-iOS%20%C2%B7%20Flutter-147EFB?logo=swift&logoColor=white" alt="iOS · Flutter">
 </p>
@@ -14,10 +14,11 @@
 ---
 
 Hi there! I'm a mobile developer (iOS · Flutter) who now spends most of the day **designing the environment AI agents work in**.  
-I'm currently working at **NAVER**, and on the side I run [**doggodking-company**](https://github.com/doggodking-company) — a GitHub org where agents open the issues, write the PRs, review each other, and ship, while I set the direction and the rules.
+I currently work on **NAVER** projects as a partner engineer (Social Apps, through NAVER partner 3top), and on the side I run [**doggodking-company**](https://github.com/doggodking-company) — a GitHub org where agents open the issues, write the PRs, review each other, and ship, while I set the direction and the rules.
 
 > iOS · Flutter 기반 모바일 개발자로 시작해, 지금은 **AI 에이전트가 일하는 환경(하네스)을 설계하는 일**에 집중하고 있습니다.  
-> 현재 **NAVER**에서 업무 중이며, 개인 조직 **doggodking-company**에서는 에이전트가 이슈를 만들고, PR을 쓰고, 서로 리뷰하고, 배포까지 하는 체계를 운영합니다. 저는 방향과 규칙을 정합니다.
+> 현재 **소셜앱스** 소속으로, NAVER 협력사 **3top**을 통해 **NAVER** 프로젝트를 수행하고 있습니다.  
+> 개인 조직 **doggodking-company**에서는 에이전트가 이슈를 만들고, PR을 쓰고, 서로 리뷰하고, 배포까지 하는 체계를 운영합니다. 저는 방향과 규칙을 정합니다.
 
 ---
 
@@ -246,7 +247,7 @@ Projects developed mostly by agents on top of fetchbook — I own the requiremen
 
 | Project | Description |
 |--------|-------------|
-| **NAVER** | Currently working · project details confidential |
+| **NAVER** *(via 3top · Social Apps)* | Current · partner engineer on NAVER projects · details confidential |
 | **\*\*\*Log** | Automated log analysis, extraction and report generation *(details confidential)* |
 | **r\*\*\*\*-api** | API design for review analysis automation *(details confidential)* |
 | **r\*\*\*-youtube** | Architecture design for YouTube review analysis automation *(details confidential)* |
