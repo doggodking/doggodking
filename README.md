@@ -94,7 +94,7 @@ flowchart LR
 
 ---
 
-### 📘 [fetchbook](https://github.com/doggodking-company/fetchbook) — the foundation of everything <sub>(private)</sub>
+### 📘 fetchbook — the foundation of everything <sub>(private)</sub>
 
 > **에이전트 개발 환경 세팅과 자동화의 핵심.** 지금 조직에서 돌아가는 모든 작업의 근간이 되는 하네스 저장소입니다.  
 > “일을 잘하는 방법”을 저장소마다 새로 쓰지 않고, 한 곳에서 관리해 모든 저장소에 동기화합니다.
@@ -109,7 +109,7 @@ flowchart LR
 
 `Node.js` `GitHub Actions` `Claude Code hooks & skills` `Codex` `Gemini` `ADR` · **~410 issues/PRs · 456 tests**
 
-### 🏠 [doghouse](https://github.com/doggodking-company/doghouse) — gate & runners on the Mac Studio <sub>(private)</sub>
+### 🏠 doghouse — gate & runners on the Mac Studio <sub>(private)</sub>
 
 > 에이전트가 쓰는 모든 글을 봇 이름으로 남기게 하는 게이트와, 조직 셀프 호스티드 러너를 관리합니다. Mac Studio 상주 에이전트가 운영합니다.
 
