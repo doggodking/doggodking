@@ -77,10 +77,10 @@ flowchart LR
 
 ### 🏠 doghouse — agent identity, permissions and CI runners
 
+<img src="https://avatars.githubusercontent.com/in/5342015?v=4&s=40" width="20" alt=""> dogclaude &nbsp; <img src="https://avatars.githubusercontent.com/in/5221820?v=4&s=40" width="20" alt=""> dogcodex &nbsp; <img src="https://avatars.githubusercontent.com/in/5234490?v=4&s=40" width="20" alt=""> doggemini &nbsp; <img src="https://avatars.githubusercontent.com/in/5341800?v=4&s=40" width="20" alt=""> macstudio-agent
+
 - **Every agent has its own bot identity** — issues, PRs and reviews show exactly which agent did what, instead of everything appearing under my account.
   > **에이전트마다 자기 봇 계정** — 모든 기록이 제 계정으로 남는 대신, 이슈·PR·리뷰마다 어느 에이전트가 무엇을 했는지 정확히 드러납니다.
-
-  <img src="https://avatars.githubusercontent.com/in/5342015?v=4&s=40" width="20" alt=""> dogclaude &nbsp; <img src="https://avatars.githubusercontent.com/in/5221820?v=4&s=40" width="20" alt=""> dogcodex &nbsp; <img src="https://avatars.githubusercontent.com/in/5234490?v=4&s=40" width="20" alt=""> doggemini &nbsp; <img src="https://avatars.githubusercontent.com/in/5341800?v=4&s=40" width="20" alt=""> macstudio-agent
 - **Least privilege** — each write gets a short-lived permission limited to one project and only the access it asked for.
   > **최소 권한** — 쓰기 작업마다 한 프로젝트, 요청한 권한으로만 제한된 단기 권한을 발급합니다.
 - **CI that doesn't stall** — jobs run on an always-on Mac Studio as well as GitHub's hosted runners. Each job is assigned by kind, and most can fall back to the other side when one is unavailable.
@@ -107,14 +107,14 @@ Built on the open-source [Onyx](https://github.com/onyx-dot-app/onyx) search pla
 ### Recent · GitHub <sub>(private)</sub>
 > 최근 프로젝트 · GitHub (비공개)
 
-| Project | Description |
-|--------|-------------|
-| **fetchbook · doghouse** | Shared agent setup for every project — rules, review, bot identities and CI (see above)<br><sub>모든 프로젝트가 함께 쓰는 에이전트 작업 환경 — 규칙, 리뷰, 봇 계정, CI (위 설명 참고)</sub> |
-| **onyx** | Team knowledge base that agents read and write through MCP (see above)<br><sub>에이전트가 MCP로 읽고 기록하는 팀 지식 저장소 (위 설명 참고)</sub> |
-| **SocialBack** | Backs up social media posts and media to your own PC · Python · FastAPI · React<br><sub>소셜 미디어 게시물과 미디어를 내 PC에 백업하는 도구</sub> |
-| **Doloc City** | Fan guide & community site for the game *Doloc Town* — game data extracted automatically and shown in 9 languages, with a map and a farm-layout simulator · Python · JavaScript<br><sub>게임 *Doloc Town* 가이드·커뮤니티 사이트 — 게임 자료를 자동으로 추출해 9개 언어로 제공하고, 지도와 농장 배치 시뮬레이터를 갖춤</sub> |
-| **ComfyUI Workflows** | Image & video generation workflows built from Python code and verified by actually running them, plus a Korean translation add-on for a ComfyUI extension · Python<br><sub>Python 코드로 만들고 실제 실행으로 검증하는 이미지·영상 생성 워크플로, ComfyUI 확장의 한국어 번역 애드온</sub> |
-| **Member Point System** | Membership point management with an admin dashboard, automatic point expiration and Excel data migration · Next.js · TypeScript · Postgres<br><sub>관리자 대시보드, 포인트 자동 소멸, 엑셀 데이터 이전을 갖춘 멤버십 포인트 관리 시스템</sub> |
+| Project | Description | Stack |
+|--------|-------------|-------|
+| **fetchbook · doghouse** | Shared agent setup for every project — rules, review, bot identities and CI (see above)<br><sub>모든 프로젝트가 함께 쓰는 에이전트 작업 환경 — 규칙, 리뷰, 봇 계정, CI (위 설명 참고)</sub> | Node.js · GitHub Actions · Claude Code |
+| **onyx** | Team knowledge base that agents read and write through MCP (see above)<br><sub>에이전트가 MCP로 읽고 기록하는 팀 지식 저장소 (위 설명 참고)</sub> | Python · MCP · Onyx |
+| **SocialBack** | Backs up social media posts and media to your own PC<br><sub>소셜 미디어 게시물과 미디어를 내 PC에 백업하는 도구</sub> | Python · FastAPI · React |
+| **Doloc City** | Fan guide & community site for the game *Doloc Town* — game data extracted automatically and shown in 9 languages, with a map and a farm-layout simulator<br><sub>게임 *Doloc Town* 가이드·커뮤니티 사이트 — 게임 자료를 자동으로 추출해 9개 언어로 제공하고, 지도와 농장 배치 시뮬레이터를 갖춤</sub> | Python · JavaScript |
+| **ComfyUI Workflows** | Image & video generation workflows built from Python code and verified by actually running them, plus a Korean translation add-on for a ComfyUI extension<br><sub>Python 코드로 만들고 실제 실행으로 검증하는 이미지·영상 생성 워크플로, ComfyUI 확장의 한국어 번역 애드온</sub> | Python |
+| **Member Point System** | Membership point management with an admin dashboard, automatic point expiration and Excel data migration<br><sub>관리자 대시보드, 포인트 자동 소멸, 엑셀 데이터 이전을 갖춘 멤버십 포인트 관리 시스템</sub> | Next.js · TypeScript · Postgres |
 
 ### Career
 > 경력
@@ -216,13 +216,13 @@ Stacks I haven't formally studied, but have shipped real work on with agents.
 ## 🚀 Current Focus
 
 - 🤖 Making multi-agent development dependable — shared rules, cross-model review and clear accountability
-  > 여러 에이전트가 함께 개발해도 믿을 수 있도록 공통 규칙, 교차 리뷰, 책임 구분을 다듬고 있어요.
+  > 여러 에이전트가 함께 개발해도 믿을 수 있도록 공통 규칙, 교차 리뷰, 책임 구분을 다듬고 있습니다.
 
 - 📚 Building a team knowledge base that agents both read from and write to
-  > 에이전트가 근거로 읽고, 처리한 일을 다시 기록하는 팀 지식 저장소를 만들고 있어요.
+  > 에이전트가 읽기도 하고 기록하기도 하는 팀 지식 저장소를 만들고 있습니다.
 
 - 🧪 Experimenting with local AI — voice-cloning TTS and ComfyUI image workflows
-  > 로컬 AI(음성 복제 TTS, ComfyUI 이미지 워크플로)를 실험하고 있어요.
+  > 로컬 AI(음성 복제 TTS, ComfyUI 이미지 워크플로)를 실험하고 있습니다.
 
 ---
 
