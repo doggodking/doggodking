@@ -40,8 +40,8 @@ He may look lazy and spaced out, but when it comes to code, he works with divine
 | | |
 |---|---|
 | **1,080+** issues & PRs opened since the harness went live (2026-10) | **98.5%** of them authored by agent bots |
-| **11** repositories synced from one harness repo | **3** model families cross-reviewing PRs (Claude · Codex · Gemini) |
-| **456** automated tests guarding the harness itself | **1** always-on Mac Studio running runners, MCP servers & sync jobs |
+| **11** repositories set up from one harness repo (8 active) | **3** model families cross-reviewing PRs (Claude · Codex · Gemini) |
+| **449** automated tests guarding the harness itself | **1** always-on Mac Studio running runners, MCP servers & sync jobs |
 
 > 2026년 10월 하네스 도입 이후 생성된 이슈·PR 1,080여 건 중 98.5%를 에이전트 봇이 작성했습니다.
 
@@ -108,7 +108,7 @@ flowchart LR
 - **Cost-aware runner routing** — after the org burned its 3,000 hosted minutes in November, I measured every run (≈60% was reviewer CI, most jobs ~10 s billed as 1 min) and re-routed jobs **by kind** with **per-run fallback** between GitHub-hosted and the Mac Studio runners (ADR 0005).
 - **Decisions on record** — `GLOSSARY.md` for shared vocabulary, ADRs for every org-wide decision, requirements and measured facts kept as pinned issues.
 
-`Node.js` `GitHub Actions` `Claude Code hooks & skills` `Codex` `Gemini` `ADR` · **~410 issues/PRs · 456 tests**
+`Node.js` `GitHub Actions` `Claude Code hooks & skills` `Codex` `Gemini` `ADR` · **~410 issues/PRs · 449 tests**
 
 ### 🏠 doghouse — gate & runners on the Mac Studio <sub>(private)</sub>
 
