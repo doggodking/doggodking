@@ -14,7 +14,7 @@
 ---
 
 Hi there! I'm a mobile developer (iOS · Flutter) who now spends most of the day **designing the environment AI agents work in**.  
-I currently work on **NAVER** projects as a partner engineer (Social Apps, through NAVER partner 3top), and on the side I run [**doggodking-company**](https://github.com/doggodking-company) — a GitHub org where agents open the issues, write the PRs, review each other, and ship, while I set the direction and the rules.
+I currently work on **NAVER** projects as a partner engineer (SocialApps, through NAVER partner 3top), and on the side I run [**doggodking-company**](https://github.com/doggodking-company) — a GitHub org where agents open the issues, write the PRs, review each other, and ship, while I set the direction and the rules.
 
 > iOS · Flutter 기반 모바일 개발자로 시작해, 지금은 **AI 에이전트가 일하는 환경(하네스)을 설계하는 일**에 집중하고 있습니다.  
 > 현재 **소셜앱스** 소속으로, NAVER 협력사 **3top**을 통해 **NAVER** 프로젝트를 수행하고 있습니다.  
@@ -247,7 +247,7 @@ Projects developed mostly by agents on top of fetchbook — I own the requiremen
 
 | Project | Description |
 |--------|-------------|
-| **NAVER** *(via 3top · Social Apps)* | Current · partner engineer on NAVER projects · details confidential |
+| **NAVER** *(via 3top · SocialApps)* | Current · partner engineer on NAVER projects · details confidential |
 | **\*\*\*Log** | Automated log analysis, extraction and report generation *(details confidential)* |
 | **r\*\*\*\*-api** | API design for review analysis automation *(details confidential)* |
 | **r\*\*\*-youtube** | Architecture design for YouTube review analysis automation *(details confidential)* |
