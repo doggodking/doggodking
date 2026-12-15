@@ -29,11 +29,11 @@ He may look lazy and spaced out, but when it comes to code, he works with divine
 
 ## 🤖 Working with AI Agents
 
-I run **several AI agents (Claude, Codex and Gemini) across many projects**. Getting one agent to write code is easy. The hard part is making all of them follow the same rules, check each other's work and stay within their permissions.
-> **여러 프로젝트에서 여러 AI 에이전트**(Claude, Codex, Gemini)를 함께 씁니다. 에이전트 하나에게 코드를 쓰게 하는 것은 쉽습니다. 어려운 것은 모든 에이전트가 같은 규칙을 따르고, 서로의 작업을 검토하고, 권한 밖으로 나가지 않게 하는 일입니다.
+Getting one AI agent to write code is easy. But once there are **many projects and several agents (Claude, Codex, Gemini) working together**, each project ends up with different rules, and it gets hard to tell who changed what.
+> AI 에이전트 하나에게 코드를 쓰게 하는 것은 쉽습니다. 하지만 **프로젝트가 많아지고 여러 에이전트**(Claude, Codex, Gemini)를 함께 쓰기 시작하면 규칙이 제각각이 되고, 누가 무엇을 바꿨는지 파악하기 어려워집니다.
 
-In my own GitHub organization, [**doggodking-company**](https://github.com/doggodking-company), I built the setup that does this. I set the goals and make the decisions. Agents plan, implement, open PRs and review.
-> 개인 GitHub 조직 **doggodking-company**에 이를 위한 환경을 직접 만들었습니다. 저는 목표를 정하고 결정을 내립니다. 에이전트는 계획, 구현, PR 작성, 리뷰를 맡습니다.
+To solve this, I built a system in my own GitHub organization, [**doggodking-company**](https://github.com/doggodking-company), that manages many projects under one standard. I set the goals and make the final calls. Agents do the planning, implementation, code review and testing.
+> 이를 해결하려고 개인 GitHub 조직 **doggodking-company**에 여러 프로젝트를 하나의 기준으로 관리하는 시스템을 직접 만들었습니다. 저는 목표 설정과 최종 판단을 맡고, 에이전트는 계획, 구현, 코드 리뷰, 테스트를 맡습니다.
 
 ```mermaid
 flowchart LR
@@ -42,7 +42,7 @@ flowchart LR
     AG["🤖 Agents<br/>Claude, Codex, Gemini"]
     PJ[("🗂️ Projects")]
     DH["🏠 doghouse<br/>own bot identity, scoped access"]
-    OX["📚 onyx<br/>team knowledge base"]
+    OX["📚 onyx<br/>document store and search index"]
 
     ME -- "sets the rules" --> FB
     ME -- "gives goals" --> AG
@@ -50,7 +50,7 @@ flowchart LR
     AG -- "work in" --> PJ
     AG -- "write to GitHub through" --> DH
     DH --> PJ
-    AG -- "read and record knowledge" --> OX
+    AG -- "search, open and save documents" --> OX
 ```
 
 ### 📘 fetchbook: one agent setup for every project
@@ -58,8 +58,8 @@ flowchart LR
 **Problem:** Every project kept its own agent instructions. They drifted apart, a fix made in one project didn't carry over to the others, and each new project started from zero.
 > **문제:** 프로젝트마다 에이전트 지침을 따로 관리했습니다. 지침은 서로 어긋났고, 한 프로젝트에서 고친 것이 다른 프로젝트에 이어지지 않았으며, 새 프로젝트는 매번 처음부터 시작했습니다.
 
-**What I built:** A central repository that defines how agents work, from rules and skills to automatic hooks, PR review and CI. It keeps every project up to date by opening an update PR in each one.
-> **만든 것:** 규칙, 스킬, 자동 훅, PR 리뷰, CI까지 에이전트가 일하는 방식을 한곳에서 정의하는 저장소입니다. 프로젝트마다 업데이트 PR을 열어 모든 프로젝트를 최신 상태로 맞춥니다.
+**What I built:** A central repository that defines how agents work, from rules and skills to automatic hooks, PR review and CI. When something changes, it automatically opens an update PR in each project to keep them all up to date.
+> **만든 것:** 규칙, 스킬, 자동 훅, PR 리뷰, CI까지 에이전트가 일하는 방식을 한곳에서 정의하는 저장소입니다. 내용이 바뀌면 프로젝트마다 자동으로 업데이트 PR을 열어 모든 프로젝트를 최신 상태로 맞춥니다.
 
 - **Right guidance at the right time:** agents load only what applies to the task at hand, instead of one giant instruction file.
   > **필요한 때 필요한 지침만:** 거대한 지침 파일 하나 대신, 에이전트는 지금 하는 작업에 해당하는 지침만 불러옵니다.
@@ -69,8 +69,8 @@ flowchart LR
   > **검증된 스킬 우선:** 일반적인 작업 방법은 잘 관리되는 공개 스킬을 쓰고, 각 프로젝트에는 그 프로젝트만의 지식만 둡니다.
 - **Cross-model review:** PRs are reviewed automatically by other AI models too, not only by the one that wrote them.
   > **교차 모델 리뷰:** PR은 작성한 모델뿐 아니라 다른 AI 모델도 자동으로 리뷰합니다.
-- **Decisions written down:** each decision is recorded with its reason, so agents don't reopen settled questions.
-  > **결정 기록:** 결정마다 이유를 함께 기록해, 에이전트가 이미 정해진 문제를 다시 꺼내지 않게 합니다.
+- **Decisions written down:** important decisions are recorded with their reasons, so agents don't reopen settled questions.
+  > **결정 기록:** 중요한 결정마다 이유를 함께 기록해, 에이전트가 이미 끝난 논의를 다시 꺼내지 않게 합니다.
 
 **Result:** A new project gets the same working setup on day one, and an improvement made once reaches every project.
 > **결과:** 새 프로젝트도 첫날부터 같은 작업 환경을 갖추고, 한 번 개선한 것이 모든 프로젝트에 반영됩니다.
@@ -92,23 +92,20 @@ flowchart LR
 - **CI that doesn't stall:** jobs run on both self-hosted and GitHub-hosted runners. Each job is assigned by kind, and most can fall back to the other side when one is unavailable.
   > **멈추지 않는 CI:** 작업은 자체 러너와 GitHub 호스팅 러너 양쪽에서 돕니다. 작업 종류에 따라 러너를 배정하고, 한쪽을 쓸 수 없으면 대부분의 작업이 다른 쪽으로 넘어갑니다.
 
-### 📚 onyx: shared knowledge that every teammate's agent can use
+### 📚 onyx: a document store and search index, customized for agents
 
 **Problem:** A team's knowledge is scattered across wikis, chat threads and documents. Each person's agent starts without it, and whatever one agent figures out is lost when the session ends.
 > **문제:** 팀의 지식은 위키, 대화, 문서 곳곳에 흩어져 있습니다. 팀원 각자의 에이전트는 그 지식 없이 일을 시작하고, 한 에이전트가 알아낸 것은 세션이 끝나면 사라집니다.
 
-**What I built:** A self-hosted knowledge base on the open-source [Onyx](https://github.com/onyx-dot-app/onyx) search platform. Every teammate's agent connects to it through a custom MCP server.
-> **만든 것:** 오픈소스 검색 플랫폼 Onyx 위에 직접 운영하는 지식 저장소입니다. 팀원 누구의 에이전트든 커스텀 MCP 서버로 연결됩니다.
+**What I built:** [Onyx](https://github.com/onyx-dot-app/onyx) is an open-source document store that connects many sources through connectors and finds documents quickly through its search index. I run it myself and extended it with a custom MCP server that covers what the connectors can't do.
+> **만든 것:** Onyx는 여러 소스를 커넥터로 연결하고 검색 인덱스로 문서를 빠르게 찾아 주는 오픈소스 문서 보관소입니다. 이를 직접 운영하면서, 커넥터만으로는 안 되는 부분을 커스텀 MCP 서버로 확장했습니다.
 
-- **Read:** agents answer from the team's own documents and cite them, and say so when nothing is found instead of guessing.
-  > **읽기:** 에이전트는 팀 문서를 근거로 출처와 함께 답하고, 근거가 없으면 추측하지 않고 없다고 말합니다.
-- **Write back:** what an agent learns while working is saved back as a document, so the next agent can pick up from there, no matter whose it is.
-  > **다시 쓰기:** 에이전트가 일하며 알게 된 것을 문서로 다시 저장해, 누구의 에이전트든 다음 에이전트가 거기서 이어서 일합니다.
-- **Same format for everyone:** instructions and skills ship as one plugin, so every agent records knowledge in the same shape and it stays searchable.
-  > **모두 같은 형식:** 지침과 스킬을 플러그인 하나로 배포해, 모든 에이전트가 같은 형식으로 기록하고 그 기록이 계속 검색됩니다.
-
-**Result:** Knowledge builds up across people and sessions instead of disappearing, and it works the same for any kind of team work.
-> **결과:** 지식이 사라지지 않고 사람과 세션을 넘어 쌓이며, 어떤 팀 업무에서든 같은 방식으로 쓸 수 있습니다.
+- **Search index:** agents use Onyx's own search and indexing as it is to find the documents they need, quickly and accurately.
+  > **검색 색인 활용:** Onyx의 검색과 색인 기능을 그대로 써서, 에이전트가 필요한 문서를 빠르고 정확하게 찾습니다.
+- **Original documents and attachments:** connectors alone can't open images or the original document. The custom server keeps the documents as files of its own, so agents can open not only search results but also the original document, its images and its attachments.
+  > **원본 문서와 첨부파일 열람:** 커넥터만으로는 이미지나 원본 문서를 열 수 없습니다. 커스텀 서버가 문서를 자체 파일로 관리해, 에이전트가 검색 결과뿐 아니라 원본 문서, 이미지, 첨부파일까지 직접 엽니다.
+- **Write back:** what an agent learns while working is saved back as a document in one shared format, so the knowledge keeps building up when a session ends or another teammate's agent takes over.
+  > **지식 재기록:** 에이전트가 일하며 새로 알게 된 것을 통일된 양식의 문서로 다시 저장해, 세션이 끝나거나 다른 팀원의 에이전트가 이어받아도 지식이 그대로 쌓입니다.
 
 ---
 
@@ -117,14 +114,17 @@ flowchart LR
 ### Recent projects on GitHub (private)
 > GitHub의 최근 프로젝트 (비공개)
 
+Beyond mobile (iOS, Flutter), my main field, I used this agent system to finish real projects in web, backend and data processing, areas I never formally studied.
+> 주력 분야인 모바일(iOS, Flutter) 외에, 정식으로 배우지 않은 웹, 백엔드, 데이터 처리 영역까지 이 에이전트 시스템으로 실제 결과물을 완성했습니다.
+
 | Project | Description | Stack |
 |--------|-------------|-------|
 | **fetchbook, doghouse** | Shared agent setup for every project: rules, review, bot identities and CI (see above)<br><sub>모든 프로젝트가 함께 쓰는 에이전트 작업 환경: 규칙, 리뷰, 봇 계정, CI (위 설명 참고)</sub> | Node.js, GitHub Actions, Claude Code |
-| **onyx** | Team knowledge base that agents read and write through MCP (see above)<br><sub>에이전트가 MCP로 읽고 기록하는 팀 지식 저장소 (위 설명 참고)</sub> | Python, MCP, Onyx |
+| **onyx** | Document store and search index for agents, extended with a custom MCP server (see above)<br><sub>에이전트용 문서 보관소와 검색 인덱스, 커스텀 MCP 서버로 확장 (위 설명 참고)</sub> | Python, MCP, Onyx |
 | **SocialBack** | Backs up social media posts and media to your own PC<br><sub>소셜 미디어 게시물과 미디어를 내 PC에 백업하는 도구</sub> | Python, FastAPI, React |
 | **Doloc City** | Fan guide and community site for the game *Doloc Town*. Game data is extracted automatically and shown in 9 languages, with a map and a farm-layout simulator<br><sub>게임 *Doloc Town*의 팬 가이드 겸 커뮤니티 사이트. 게임 자료를 자동으로 추출해 9개 언어로 제공하며, 지도와 농장 배치 시뮬레이터 포함</sub> | Python, JavaScript |
-| **ComfyUI Workflows** | Image and video generation workflows built from Python code and verified by actually running them, plus a Korean translation add-on for a ComfyUI extension<br><sub>Python 코드로 만들고 실제 실행으로 검증하는 이미지와 영상 생성 워크플로, 그리고 ComfyUI 확장의 한국어 번역 애드온</sub> | Python |
-| **Member Point System** | Membership point management with an admin dashboard, automatic point expiration and Excel data migration<br><sub>관리자 대시보드, 포인트 자동 소멸, 엑셀 데이터 이전을 갖춘 멤버십 포인트 관리 시스템</sub> | Next.js, TypeScript, Postgres |
+| **ComfyUI Workflows** | Image and video generation workflows built from Python code and verified by actually running them<br><sub>Python 코드로 만들고 실제 실행으로 검증하는 이미지와 영상 생성 워크플로</sub> | Python |
+| **Member Point System** | Membership point management with an admin dashboard, automatic point expiration and Excel data migration<br><sub>관리자 대시보드, 포인트 자동 소멸, 엑셀 데이터 이전을 갖춘 멤버십 포인트 관리 시스템</sub> | Next.js, TypeScript, PostgreSQL |
 
 ### Career
 > 경력
@@ -229,8 +229,8 @@ Stacks I haven't formally studied, but have shipped real work on with agents.
 - 🤖 Making multi-agent development dependable through shared rules, cross-model review and clear accountability
   > 여러 에이전트가 함께 개발해도 믿을 수 있도록 공통 규칙, 교차 모델 리뷰, 책임 구분을 다듬고 있습니다.
 
-- 📚 Building a team knowledge base that agents both read from and write to
-  > 에이전트가 읽기도 하고 기록하기도 하는 팀 지식 저장소를 만들고 있습니다.
+- 📚 Building a document store that agents search, open and write back to
+  > 에이전트가 검색하고, 열어 보고, 다시 기록하는 문서 보관소를 만들고 있습니다.
 
 - 🧪 Experimenting with local AI: voice-cloning TTS and ComfyUI image workflows
   > 로컬 AI(음성 복제 TTS, ComfyUI 이미지 워크플로)를 실험하고 있습니다.
