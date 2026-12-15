@@ -14,10 +14,10 @@
 ---
 
 Hi there! I'm a mobile developer (iOS · Flutter) who builds **development workflows where AI agents do the hands-on work** — and where that work stays consistent, reviewable and safe.  
-I currently work on **NAVER** projects as a partner engineer (SocialApps, through NAVER partner 3top).
+I'm currently working on **NAVER** projects.
 
 > iOS · Flutter 모바일 개발자로 일해 왔고, 지금은 **AI 에이전트가 실제 개발을 맡는 작업 환경**을 만들고 있습니다. 에이전트가 일관되게, 검토 가능하게, 안전하게 일하도록 하는 것이 목표입니다.  
-> 현재 **소셜앱스** 소속으로, NAVER 협력사 **3top**을 통해 **NAVER** 프로젝트를 수행하고 있습니다.
+> 현재 **NAVER** 프로젝트를 수행하고 있습니다.
 
 ---
 
@@ -57,7 +57,6 @@ flowchart LR
 ```
 
 ### 📘 fetchbook — one agent setup for every project
-> 에이전트 개발 환경 세팅과 자동화의 핵심. 지금 진행하는 모든 작업이 이 위에서 돌아갑니다.
 
 **Problem.** Every project kept its own agent instructions. They drifted apart, a fix made in one project never reached the others, and each new project started from zero.  
 **What I built.** A central repository that defines *how agents work* — rules, skills, automatic hooks, PR review and CI — and keeps every project up to date by opening an update PR in each one.
@@ -193,7 +192,7 @@ Side projects where agents did most of the implementation on top of this setup, 
 
 | Project | Description |
 |--------|-------------|
-| **NAVER** *(via 3top · SocialApps)* | Current · partner engineer on NAVER projects · details confidential |
+| **NAVER** *(SocialApps · 3top)* | Ongoing · project details confidential |
 | **\*\*\*Log** | Automated log analysis, extraction and report generation *(details confidential)* |
 | **r\*\*\*\*-api** | API design for review analysis automation *(details confidential)* |
 | **r\*\*\*-youtube** | Architecture design for YouTube review analysis automation *(details confidential)* |
