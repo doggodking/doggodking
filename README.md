@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/doggodking/doggodking/refs/heads/main/run.png" width="500" alt="Motivational Doggodking">
+  <img src="assets/walk-alone.svg" width="100%" alt="doggodking: a crowned Shiba in a red cape keeps walking through the dawn">
 </p>
 
 <h3 align="center">"If you're not moving forward, you're falling behind."</h3>
@@ -11,19 +11,49 @@
   <img src="https://img.shields.io/badge/Focus-AI%20Agent%20Workflows-CC785C" alt="AI Agent Workflows">
 </p>
 
----
-
 Hi there! I'm a mobile developer (iOS, Flutter) who builds **development workflows where AI agents do the hands-on work**. My focus is keeping that work consistent, reviewable and safe. I'm currently working on **NAVER** projects.
 > 안녕하세요! iOS, Flutter 모바일 개발자로, **AI 에이전트가 실제 개발을 맡는 작업 환경**을 만들고 있습니다. 에이전트의 작업이 일관되고, 검토할 수 있고, 안전하도록 하는 데 집중합니다. 현재 **NAVER** 프로젝트를 수행하고 있습니다.
 
----
+## 👑 About the Name
 
-👑 About the Name
+<img src="run.png" align="right" width="170" alt="doggodking walking at his own pace while others run">
 
-DOGGODKING = Dog + God + King
+**DOGGODKING = Dog + God + King**
 
 He may look lazy and spaced out, but when it comes to code, he works with divine focus and dignity.
 > 평소엔 나태하고 멍청하지만, 일 앞에선 신성하게 임하며 코드의 존엄을 지키는 캐릭터입니다.
+
+<br clear="both">
+
+---
+
+## 📱 Apps I've Worked On
+
+<p align="center">
+  <a href="https://apps.apple.com/kr/app/id1622149150"><img src="assets/apps/abc.webp" width="62" alt="ABC-MART" title="ABC-MART"></a>
+  <a href="https://apps.apple.com/kr/app/id1472679606"><img src="assets/apps/art.webp" width="62" alt="A-RT" title="A-RT"></a>
+  <a href="https://apps.apple.com/kr/app/id1622144454"><img src="assets/apps/gs.webp" width="62" alt="GRAND STAGE" title="GRAND STAGE"></a>
+  <a href="https://apps.apple.com/kr/app/id1480466201"><img src="assets/apps/ots.webp" width="62" alt="ON THE SPOT" title="ON THE SPOT"></a>
+  <a href="https://apps.apple.com/kr/app/id1466755724"><img src="assets/apps/oy.webp" width="62" alt="OLIVE YOUNG Global" title="OLIVE YOUNG Global"></a>
+  <a href="https://apps.apple.com/kr/app/id1027284576"><img src="assets/apps/w-ko.webp" width="62" alt="W Shopping" title="W Shopping"></a>
+  <a href="https://apps.apple.com/kr/app/id429151787"><img src="assets/apps/hp.webp" width="62" alt="Homeplus" title="Homeplus"></a>
+  <a href="https://apps.apple.com/kr/app/id687619460"><img src="assets/apps/hns.webp" width="62" alt="Home&amp;Shopping" title="Home&amp;Shopping"></a>
+  <a href="https://apps.apple.com/kr/app/id1037957914"><img src="assets/apps/sc.webp" width="62" alt="Samsung Card Shopping" title="Samsung Card Shopping"></a>
+  <a href="https://apps.apple.com/kr/app/id1599229682"><img src="assets/apps/hc.webp" width="62" alt="Hyundai/Genesis Certified" title="Hyundai/Genesis Certified"></a>
+  <a href="https://apps.apple.com/kr/app/id1174757125"><img src="assets/apps/tota.webp" width="62" alt="Tota Subway" title="Tota Subway"></a>
+</p>
+
+Client apps I have built, maintained or advised on, all on the App Store today. Tap an icon to open its store page. What I did on each one is in [Career](#career).
+> 개발, 유지보수, 기술 자문으로 참여한 고객사 앱 가운데 지금 App Store에 있는 것들입니다. 아이콘을 누르면 스토어 페이지가 열립니다. 앱마다 맡은 일은 [경력](#career)에 있습니다.
+
+## 🌾 Doloc City
+
+<a href="https://doloccity.com"><img src="assets/doloc-city.webp" width="100%" alt="Doloc City home page with search, calendar, items, recipes, monsters and residents"></a>
+
+A fan guide and community site for the game *Doloc Town*, live at [doloccity.com](https://doloccity.com). Game data is extracted automatically and shown in 9 languages, with a map and a farm-layout simulator.
+> 게임 *Doloc Town*의 팬 가이드 겸 커뮤니티 사이트입니다. [doloccity.com](https://doloccity.com)에서 바로 볼 수 있습니다. 게임 자료를 자동으로 추출해 9개 언어로 제공하며, 지도와 농장 배치 시뮬레이터가 있습니다.
+
+<sub>Unofficial fan site. Game artwork belongs to its developer. · 비공식 팬 사이트이며, 게임 그림의 권리는 개발사에 있습니다.</sub>
 
 ---
 
@@ -61,6 +91,9 @@ flowchart LR
 **What I built:** A central repository that defines how agents work, from rules and skills to automatic hooks, PR review and CI. When something changes, it automatically opens an update PR in each project to keep them all up to date.
 > **만든 것:** 규칙, 스킬, 자동 훅, PR 리뷰, CI까지 에이전트가 일하는 방식을 한곳에서 정의하는 저장소입니다. 내용이 바뀌면 프로젝트마다 자동으로 업데이트 PR을 열어 모든 프로젝트를 최신 상태로 맞춥니다.
 
+<details>
+<summary><b>How it works</b> · 자세히 보기</summary>
+
 - **Right guidance at the right time:** agents load only what applies to the task at hand, instead of one giant instruction file.
   > **필요한 때 필요한 지침만:** 거대한 지침 파일 하나 대신, 에이전트는 지금 하는 작업에 해당하는 지침만 불러옵니다.
 - **Goal first:** before starting, an agent restates the goal and confirms it with me, so work doesn't drift.
@@ -75,6 +108,8 @@ flowchart LR
 **Result:** A new project gets the same working setup on day one, and an improvement made once reaches every project.
 > **결과:** 새 프로젝트도 첫날부터 같은 작업 환경을 갖추고, 한 번 개선한 것이 모든 프로젝트에 반영됩니다.
 
+</details>
+
 ### 🏠 doghouse: agent identity, permissions and CI runners
 
 <img src="https://avatars.githubusercontent.com/in/5342015?v=4&s=40" width="20" alt=""> dogclaude &nbsp; <img src="https://avatars.githubusercontent.com/in/5221820?v=4&s=40" width="20" alt=""> dogcodex &nbsp; <img src="https://avatars.githubusercontent.com/in/5234490?v=4&s=40" width="20" alt=""> doggemini
@@ -85,12 +120,17 @@ flowchart LR
 **What I built:** A gateway that agents go through to write to GitHub, together with the setup for the organization's CI runners.
 > **만든 것:** 에이전트가 GitHub에 쓸 때 거치는 게이트웨이와, 조직의 CI 러너 구성입니다.
 
+<details>
+<summary><b>How it works</b> · 자세히 보기</summary>
+
 - **Every agent has its own bot identity:** issues, PRs and reviews show exactly which agent did what.
   > **에이전트마다 자기 봇 계정:** 이슈, PR, 리뷰마다 어느 에이전트가 무엇을 했는지 정확히 드러납니다.
 - **Least privilege:** each write gets a short-lived permission limited to one project and only the access it asked for.
   > **최소 권한:** 쓰기 작업마다 한 프로젝트, 요청한 권한으로만 제한된 단기 권한을 발급합니다.
 - **CI that doesn't stall:** jobs run on both self-hosted and GitHub-hosted runners. Each job is assigned by kind, and most can fall back to the other side when one is unavailable.
   > **멈추지 않는 CI:** 작업은 자체 러너와 GitHub 호스팅 러너 양쪽에서 돕니다. 작업 종류에 따라 러너를 배정하고, 한쪽을 쓸 수 없으면 대부분의 작업이 다른 쪽으로 넘어갑니다.
+
+</details>
 
 ### 📚 onyx: a document store and search index, customized for agents
 
@@ -100,6 +140,9 @@ flowchart LR
 **What I built:** [Onyx](https://github.com/onyx-dot-app/onyx) is an open-source document store that connects many sources through connectors and finds documents quickly through its search index. I run it myself and extended it with a custom MCP server that covers what the connectors can't do.
 > **만든 것:** Onyx는 여러 소스를 커넥터로 연결하고 검색 인덱스로 문서를 빠르게 찾아 주는 오픈소스 문서 보관소입니다. 이를 직접 운영하면서, 커넥터만으로는 안 되는 부분을 커스텀 MCP 서버로 확장했습니다.
 
+<details>
+<summary><b>How it works</b> · 자세히 보기</summary>
+
 - **Search index:** agents use Onyx's own search and indexing as it is to find the documents they need, quickly and accurately.
   > **검색 색인 활용:** Onyx의 검색과 색인 기능을 그대로 써서, 에이전트가 필요한 문서를 빠르고 정확하게 찾습니다.
 - **Original documents and attachments:** connectors alone can't open images or the original document. The custom server keeps the documents as files of its own, so agents can open not only search results but also the original document, its images and its attachments.
@@ -107,12 +150,12 @@ flowchart LR
 - **Write back:** what an agent learns while working is saved back as a document in one shared format, so the knowledge keeps building up when a session ends or another teammate's agent takes over.
   > **지식 재기록:** 에이전트가 일하며 새로 알게 된 것을 통일된 양식의 문서로 다시 저장해, 세션이 끝나거나 다른 팀원의 에이전트가 이어받아도 지식이 그대로 쌓입니다.
 
+</details>
+
 ---
 
-## 🧪 Featured Projects
-
-### Recent projects on GitHub (private)
-> GitHub의 최근 프로젝트 (비공개)
+## 🧪 Recent Projects (private repositories)
+> 최근 프로젝트 (비공개 저장소)
 
 Beyond mobile (iOS, Flutter), my main field, I used this agent system to finish real projects in web, backend and data processing, areas I never formally studied.
 > 주력 분야인 모바일(iOS, Flutter) 외에, 정식으로 배우지 않은 웹, 백엔드, 데이터 처리 영역까지 이 에이전트 시스템으로 실제 결과물을 완성했습니다.
@@ -126,7 +169,7 @@ Beyond mobile (iOS, Flutter), my main field, I used this agent system to finish 
 | **ComfyUI Workflows** | Image and video generation workflows built from Python code and verified by actually running them<br><sub>Python 코드로 만들고 실제 실행으로 검증하는 이미지와 영상 생성 워크플로</sub> | Python |
 | **Member Point System** | Membership point management with an admin dashboard, automatic point expiration and Excel data migration<br><sub>관리자 대시보드, 포인트 자동 소멸, 엑셀 데이터 이전을 갖춘 멤버십 포인트 관리 시스템</sub> | Next.js, TypeScript, PostgreSQL |
 
-### Career
+## Career
 > 경력
 
 | Project | Description |
@@ -150,6 +193,19 @@ Beyond mobile (iOS, Flutter), my main field, I used this agent system to finish 
 | **RemoteCamPlus (SkyMobis)** | Native IP camera viewer app for SkyMobis U.S. branch<br><sub>SkyMobis 미국 지사용 네이티브 IP 카메라 뷰어 앱</sub> |
 | **EasyNetTouchHD** | IP camera viewer app for U.S. market (legacy)<br><sub>미국 시장용 IP 카메라 뷰어 앱 (레거시)</sub> |
 | **NVT Client (Durumi)** | iOS Onvif client paired with custom Android/Linux server stack<br><sub>자체 Android/Linux 서버와 연동하는 iOS Onvif 클라이언트</sub> |
+
+---
+
+## 🚀 Current Focus
+
+- 🤖 Making multi-agent development dependable through shared rules, cross-model review and clear accountability
+  > 여러 에이전트가 함께 개발해도 믿을 수 있도록 공통 규칙, 교차 모델 리뷰, 책임 구분을 다듬고 있습니다.
+
+- 📚 Building a document store that agents search, open and write back to
+  > 에이전트가 검색하고, 열어 보고, 다시 기록하는 문서 보관소를 만들고 있습니다.
+
+- 🧪 Experimenting with local AI: voice-cloning TTS and ComfyUI image workflows
+  > 로컬 AI(음성 복제 TTS, ComfyUI 이미지 워크플로)를 실험하고 있습니다.
 
 ---
 
@@ -194,9 +250,10 @@ Stacks I haven't formally studied, but have shipped real work on with agents.
 ![ComfyUI](https://img.shields.io/badge/ComfyUI-1C1C1C?logoColor=white)
 [![Krita](https://img.shields.io/badge/Krita-203759?logoColor=white)](https://krita.org)
 
----
+<details>
+<summary><b>Tools, collaboration and SDKs · 도구, 협업, SDK</b></summary>
 
-## ⚙️ Tools I Use
+### ⚙️ Tools I Use
 
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?logo=xcode&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?logo=android-studio&logoColor=white)
@@ -206,7 +263,7 @@ Stacks I haven't formally studied, but have shipped real work on with agents.
 ![Notion AI](https://img.shields.io/badge/Notion%20AI-000000?logo=notion&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-## 🧰 Version Control & Collaboration
+### 🧰 Version Control & Collaboration
 
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
@@ -214,7 +271,7 @@ Stacks I haven't formally studied, but have shipped real work on with agents.
 ![Redmine](https://img.shields.io/badge/Redmine-B32024?logo=redmine&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white)
 
-## 📦 SDK & Libraries Experience
+### 📦 SDK & Libraries Experience
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 > Crashlytics, Analytics, Messaging(FCM)
@@ -222,18 +279,7 @@ Stacks I haven't formally studied, but have shipped real work on with agents.
 - **Networking:** Alamofire, AFNetworking
 - **Marketing & Analytics:** Braze, Airbridge, TMS, Fingerpush
 
----
-
-## 🚀 Current Focus
-
-- 🤖 Making multi-agent development dependable through shared rules, cross-model review and clear accountability
-  > 여러 에이전트가 함께 개발해도 믿을 수 있도록 공통 규칙, 교차 모델 리뷰, 책임 구분을 다듬고 있습니다.
-
-- 📚 Building a document store that agents search, open and write back to
-  > 에이전트가 검색하고, 열어 보고, 다시 기록하는 문서 보관소를 만들고 있습니다.
-
-- 🧪 Experimenting with local AI: voice-cloning TTS and ComfyUI image workflows
-  > 로컬 AI(음성 복제 TTS, ComfyUI 이미지 워크플로)를 실험하고 있습니다.
+</details>
 
 ---
 
