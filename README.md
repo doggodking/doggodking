@@ -128,15 +128,15 @@ I've worked on the four ABC-MART apps since 2020 and on W Shopping since 2019.
 I plan the projects and make the final call on releases. I split development with AI agents, and Codex and Gemini cross-review the code Claude writes.
 > 기획과 최종 배포 결정은 제가 합니다. 개발은 AI 에이전트와 분담하고, Claude가 작성한 코드는 Codex와 Gemini로 교차 리뷰합니다.
 
-To keep that work reliable, I run three systems.
-> 이 과정에 필요한 시스템 세 가지를 구축해 운영합니다.
+Agent work runs on three systems.
+> 에이전트 작업은 다음 세 시스템을 기반으로 운영합니다.
 
-- **onyx**: document search for agents, running on the open-source [Onyx](https://github.com/onyx-dot-app/onyx). I use its semantic search to cut down on repeated searches and the tokens spent reading long documents. New documents are searchable within a minute. I built an MCP server for opening originals and attachments and saving new documents.
-  > 에이전트가 긴 문서를 통째로 읽느라 쓰는 토큰과 반복 검색을 줄이려고 오픈소스 Onyx의 의미 기반 검색을 붙였습니다. 새 문서는 저장 후 1분 안에 검색됩니다. 원본과 첨부 파일 조회, 문서 저장을 위한 MCP 서버는 직접 개발했습니다.
-- **fetchbook**: shared development rules for every project. When a rule changes, it opens a pull request in each project automatically.
-  > 공통 개발 규칙을 수정하면 각 프로젝트에 변경 사항을 반영하는 PR을 자동으로 생성합니다.
-- **doghouse**: separate GitHub accounts for each agent, with temporary access limited to the repository it is working on.
-  > 에이전트별로 GitHub 계정을 분리하고, 작업 중인 저장소에만 임시 권한을 부여합니다.
+- **onyx**: document search for agents, based on the open-source [Onyx](https://github.com/onyx-dot-app/onyx). Semantic search reduces repeated searches and token usage, and new documents are indexed within a minute. A custom MCP server handles access to originals and attachments, and document storage.
+  > 오픈소스 Onyx 기반의 에이전트용 문서 검색 시스템입니다. 의미 기반 검색으로 반복 검색과 토큰 사용량을 줄이고, 새 문서는 1분 안에 색인합니다. 원본과 첨부 파일 조회, 문서 저장은 자체 개발한 MCP 서버가 처리합니다.
+- **fetchbook**: agent rules, skills, hooks and code review procedures, managed in one repository. Rules that keep agents from repeating mistakes are distributed to each repository as pull requests.
+  > 에이전트 규칙, 스킬, 훅과 코드 리뷰 절차를 한 저장소에서 관리합니다. 반복되는 실수는 규칙으로 정리해 각 저장소에 PR로 배포합니다.
+- **doghouse**: a GitHub App for each agent. Repository access is controlled by the App's permissions, and the App's name and icon appear on the agent's work.
+  > 에이전트마다 GitHub App을 두고, App에 부여한 권한으로 저장소 접근 범위를 제어합니다. 작업 기록에는 해당 App의 이름과 아이콘이 표시됩니다.
 
 <h3><img src="assets/head/focus.webp" width="100%" alt="Current Focus · 진행 중인 작업"></h3>
 
