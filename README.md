@@ -2,8 +2,16 @@
   <img src="assets/banner.svg" width="100%" alt="doggodking: a crowned Shiba in a red cape walks past a ring of runes that rises like the sun">
 </p>
 
-<h3 align="center">"One work led me on to the next."</h3>
-<p align="center"><i>하나를 마치니 다음 일이 나를 불렀다.</i><br><sub>Hávamál, stanza 141, inscribed on the ring in the banner · 배너 속 고리에 새긴 글, 《하바말》 141연</sub></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/head/quote-dark.webp">
+    <img src="assets/head/quote-light.webp" width="100%" alt="&quot;One work led me on to the next.&quot; 하나를 마치니 다음 일이 나를 불렀다. Hávamál, stanza 141, inscribed on the ring in the banner · 배너의 고리에 새긴 글, 《하바말》 141연">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://doggodking.app"><img src="assets/head/link.webp" width="260" alt="doggodking.app"></a>
+</p>
 
 <!-- 새 홈페이지를 doggodking.app에 올린 뒤 이 주석을 풀어 켠다.
 <p align="center">
@@ -16,40 +24,40 @@
 Hi there! I plan, build and run my own web services, apps and tools. I've been developing iOS apps since 2012, and now also work on web apps, backend systems and data processing. I'm currently working on **NAVER** projects.
 > 안녕하세요! 웹 서비스와 앱, 도구를 직접 기획하고 개발해 운영합니다. 2012년부터 iOS 앱을 개발해 왔고, 지금은 웹과 백엔드 개발, 데이터 처리도 합니다. 현재 **NAVER** 프로젝트를 맡고 있습니다.
 
-## 👑 About the Name
+<h3><img src="assets/head/name.webp" width="100%" alt="About the Name · 이름"></h3>
 
 **DOGGODKING = Dog + God + King**
 
 The crowned Shiba in the banner is my character. He may look lazy and spaced out, but when it comes to code, he works with divine focus and guards its dignity.
 > 배너 속 왕관을 쓴 시바견이 제 캐릭터입니다. 평소엔 나태하고 멍청하지만, 일 앞에선 신성하게 임하며 코드의 존엄을 지킵니다.
 
----
+<h3><img src="assets/head/apps.webp" width="100%" alt="My Apps · 직접 만든 앱"></h3>
 
-## 🌾 My Apps
-> 직접 만든 앱
-
-### Doloc City · 돌록시티
+<a href="https://doloccity.com"><img src="assets/own/doloc.webp" width="100%" alt="Doloc City · 돌록시티, in 9 languages"></a>
 
 <a href="https://doloccity.com"><img src="assets/doloc-city.webp" width="100%" alt="Doloc City home page with search, calendar, items, recipes, monsters and residents"></a>
 
 I launched Doloc City on December 29, 2026. It is a fan guide to the game *Doloc Town*, available in 9 languages at [doloccity.com](https://doloccity.com). You can look up items, recipes, residents, monsters and maps, and try out farm layouts in a simulator.
-> 2026년 12월 29일에 연 게임 *Doloc Town*의 팬 가이드입니다. [doloccity.com](https://doloccity.com)에서 9개 언어로 볼 수 있습니다. 아이템, 레시피, 주민, 몬스터, 지도를 찾아보고, 농장에 설비와 건물을 미리 배치해 볼 수 있습니다.
+> 게임 *Doloc Town*의 팬 가이드로, 2026년 12월 29일에 열었습니다. [doloccity.com](https://doloccity.com)에서 9개 언어로 볼 수 있습니다. 아이템, 레시피, 주민, 몬스터, 지도를 찾아보고, 농장에 설비와 건물을 미리 배치해 볼 수 있습니다.
 
 <sub>JavaScript, Python, Cloudflare Workers. Unofficial fan site. · 비공식 팬 사이트입니다.</sub>
 
-### Anim Diary, Developer MBTI, Gaesubang · Anim 다이어리, 개발자 MBTI, 개수방
+<a href="https://animdiary.app"><img src="assets/own/anim.webp" width="100%" alt="Anim Diary · Anim 다이어리"></a>
 
-<img src="assets/my-apps.webp" width="100%" alt="From left: Anim Diary's lakeside village, Developer MBTI's start screen and Gaesubang's group timer">
+**Anim Diary**: a diary app for couples. You save photos and notes about the meals and places you've shared, then revisit them by exploring a lakeside village. It supports Korean, Chinese and English. I'm preparing to launch it at [animdiary.app](https://animdiary.app).
+> **Anim 다이어리**: 함께 먹은 음식과 다녀온 곳을 사진과 글로 남기는 커플 다이어리입니다. 호숫가 마을의 골목과 가게를 둘러보며 지난 기록을 다시 볼 수 있습니다. 한국어, 중국어, 영어를 지원하며 [animdiary.app](https://animdiary.app)에서 오픈을 준비하고 있습니다.
 
-- **Anim Diary**: a diary app for couples. You save photos and notes about the meals and places you've shared, then revisit them by exploring a lakeside village. It supports Korean, Chinese and English. I'm preparing to launch it at [animdiary.app](https://animdiary.app).
-  > **Anim 다이어리**: 함께 먹은 음식과 다녀온 곳을 사진과 글로 남기는 커플 다이어리입니다. 호숫가 마을의 골목과 가게를 둘러보며 지난 기록을 다시 볼 수 있습니다. 한국어, 중국어, 영어를 지원하며 [animdiary.app](https://animdiary.app)에서 오픈을 준비하고 있습니다.
-- **Developer MBTI** (2025): a test that tells you which of 16 developer types matches your work habits, in 10 languages. I wrote the questions, designed the scoring, built the app and released it by myself. It's no longer on the App Store.
-  > **개발자 MBTI** (2025): 일하는 습관으로 16가지 개발자 유형 가운데 어디에 해당하는지 알려 주는 테스트입니다. 10개 언어를 지원합니다. 질문 구성부터 채점 방식 설계, 앱 개발, 스토어 출시까지 혼자 맡았습니다. App Store 판매는 종료했습니다.
-- **Gaesubang** (2025, team project): a group timer for developers who study together, showing who is studying right now. As tech lead, I designed the app's architecture, set the development standards and built the group timer. [Source code](https://github.com/devlink-community/gaesubang-app)
-  > **개수방** (2025, 팀 프로젝트): 개발자들이 함께 공부할 때 쓰는 그룹 타이머로, 누가 지금 공부하고 있는지 서로 볼 수 있습니다. 기술 팀장을 맡아 앱의 구조를 설계하고 개발 기준을 정했으며, 그룹 타이머를 직접 개발했습니다. [소스 코드](https://github.com/devlink-community/gaesubang-app)
+<img src="assets/own/mbti.webp" width="100%" alt="Developer MBTI · 개발자 MBTI">
 
-## 🧪 Tools
-> 만든 도구
+**Developer MBTI** (2025): a test that tells you which of 16 developer types matches your work habits, in 10 languages. I wrote the questions, designed the scoring, built the app and released it by myself. It's no longer on the App Store.
+> **개발자 MBTI** (2025): 일하는 습관으로 16가지 개발자 유형 가운데 어디에 해당하는지 알려 주는 테스트입니다. 10개 언어를 지원합니다. 질문 구성부터 채점 방식 설계, 앱 개발, 스토어 출시까지 혼자 맡았습니다. App Store 판매는 종료했습니다.
+
+<a href="https://github.com/devlink-community/gaesubang-app"><img src="assets/own/gaesubang.webp" width="100%" alt="Gaesubang · 개수방"></a>
+
+**Gaesubang** (2025, team project): a group timer for developers who study together, showing who is studying right now. As tech lead, I designed the app's architecture, set the development standards and built the group timer. [Source code](https://github.com/devlink-community/gaesubang-app)
+> **개수방** (2025, 팀 프로젝트): 개발자들이 함께 공부할 때 쓰는 그룹 타이머로, 누가 지금 공부하고 있는지 서로 볼 수 있습니다. 기술 팀장을 맡아 앱의 구조를 설계하고 개발 기준을 정했으며, 그룹 타이머를 직접 개발했습니다. [소스 코드](https://github.com/devlink-community/gaesubang-app)
+
+<h3><img src="assets/head/tools.webp" width="100%" alt="Tools · 만든 도구"></h3>
 
 Most of these are in private repositories.
 > 저장소는 대부분 비공개입니다.
@@ -57,16 +65,13 @@ Most of these are in private repositories.
 | Tool | What it does |
 |------|--------------|
 | **Chatdex**<br><sub>Python, Flask</sub> | Extracts customer names, addresses and contact details from KakaoTalk chat files and saves them as CSV. Chats are processed only on the PC<br><sub>카카오톡 대화 파일에서 고객의 이름, 주소, 연락처를 찾아 CSV로 정리. 대화 내용은 PC에서만 처리</sub> |
-| **Pose analysis**<br><sub>Python, NumPy, Pillow</sub> | Describes a person's pose, hand and leg positions and camera angle in words, from skeleton, depth and outline images<br><sub>인물의 뼈대, 깊이, 외곽선 이미지를 보고 자세와 손과 다리의 모양, 카메라 방향을 글로 설명</sub> |
+| **Pose analysis**<br><sub>Python, NumPy, Pillow</sub> | Describes a person's pose, hand and leg positions and camera angle in words, from skeleton, depth and outline images<br><sub>인물의 뼈대, 깊이, 외곽선 이미지를 보고 자세, 손과 다리의 모양, 카메라 방향을 글로 설명</sub> |
 | **Voice tools**<br><sub>Python, GPT-SoVITS, Fish Audio S2-Pro</sub> | One tool extracts speech from videos. Another runs existing voice models to read lines aloud in the voice of a short sample<br><sub>영상에서 사람의 말소리만 골라 저장하는 도구와, 공개된 음성 모델을 실행해 짧은 음성 샘플의 목소리로 대사를 읽어 주는 도구</sub> |
 | **ComfyUI Workflows**<br><sub>Python</sub> | Image and video generation workflows built from Python code and verified by running them<br><sub>Python 코드로 만들고 실제로 실행해 검증한 이미지와 영상 생성 워크플로</sub> |
 | **Member Point System**<br><sub>Next.js, TypeScript, PostgreSQL</sub> | Manages membership points through an admin dashboard, with automatic point expiration and Excel data import<br><sub>관리자 화면, 포인트 자동 소멸, 엑셀 데이터 이전을 갖춘 멤버십 포인트 관리 시스템</sub> |
 | **SocialBack**<br><sub>Python, FastAPI, React</sub> | Backs up social media posts, photos and videos to a PC<br><sub>소셜 미디어의 게시물과 사진, 영상을 PC에 백업</sub> |
 
----
-
-## 📱 Client Apps
-> 회사에서 맡고 있는 앱
+<h3><img src="assets/head/client.webp" width="100%" alt="Client Apps · 회사에서 맡고 있는 앱"></h3>
 
 <p align="center">
   <a href="https://apps.apple.com/kr/app/id1622149150"><img src="assets/apps/abc.webp" width="72" alt="ABC-MART" title="ABC-MART"></a>
@@ -79,8 +84,7 @@ Most of these are in private repositories.
 I currently develop and maintain these iOS apps. Tap an icon to open its App Store page.
 > 현재 개발과 운영을 맡고 있는 iOS 앱입니다. 아이콘을 누르면 App Store 페이지가 열립니다.
 
-## Career
-> 경력
+<h3><img src="assets/head/career.webp" width="100%" alt="Career · 경력"></h3>
 
 | Project | What I did |
 |---------|------------|
@@ -101,7 +105,7 @@ I currently develop and maintain these iOS apps. Tap an icon to open its App Sto
 |---------|------------|
 | **NimblerPad**<br><sub>2017.11 – 2017.12</sub> | iPad app that works with sparring equipment<br><sub>스파링 장비와 연동되는 iPad 앱 개발</sub> |
 | **T Master** *(SKT)*<br><sub>2017.02</sub> | Updated sharing, coupons, logout and push notifications in the English learning iOS app<br><sub>영어 학습 iOS 앱의 공유 기능, 쿠폰 화면, 로그아웃 기능, 푸시 알림 수정</sub> |
-| **RentOK** *(SKT)*<br><sub>2016.12 – 2017.02</sub> | Internal iOS app for rental work<br><sub>렌탈 업무용 사내 iOS 앱 개발</sub> |
+| **RentOK** *(SKT)*<br><sub>2016.12 – 2017.02</sub> | Internal iOS app for rental work<br><sub>렌털 업무용 사내 iOS 앱 개발</sub> |
 | **Seoul Metro subway app**<br><sub>2016.06 – 2016.11</sub> | iOS app with a subway map and train locations<br><sub>노선도와 열차 위치를 보여 주는 iOS 앱 개발</sub> |
 | **Seoul Metro Beacon**<br><sub>started 2016.06</sub> | iOS app that locates users by station beacons<br><sub>역에 설치된 비콘으로 이용자의 위치를 찾는 iOS 앱 개발</sub> |
 | **Tota Subway** *(TTA)* | Native iOS app for subway complaints and real-time information<br><sub>또타지하철. 지하철 민원 접수와 실시간 정보를 제공하는 네이티브 iOS 앱 개발</sub> |
@@ -113,10 +117,7 @@ I currently develop and maintain these iOS apps. Tap an icon to open its App Sto
 
 </details>
 
----
-
-## 🧭 How I Work
-> 일하는 방식
+<h3><img src="assets/head/work.webp" width="100%" alt="How I Work · 일하는 방식"></h3>
 
 <p align="center">
   <img src="assets/steps/goal.webp" width="32%" alt="The crowned Shiba points at a goal on a chart">
@@ -137,18 +138,14 @@ As I took on more projects, I kept running into the same three problems. To solv
 - **doghouse**: gives each agent its own account and temporary access to only the repository it works on. When agents used my GitHub account, they had all of my access and their work appeared under my name.
   > 에이전트마다 계정을 따로 두고, 맡은 저장소에만 쓸 수 있는 임시 권한을 줍니다. 에이전트가 제 GitHub 계정을 쓰면 저와 같은 권한을 갖고, 한 일도 제 이름으로 남기 때문입니다.
 
----
-
-## 🚀 Current Focus
+<h3><img src="assets/head/focus.webp" width="100%" alt="Current Focus · 요즘 하는 일"></h3>
 
 - 🌾 Updating Doloc City and preparing to launch Anim Diary
   > 돌록시티를 업데이트하고 Anim 다이어리의 오픈을 준비하고 있습니다.
-- 🧪 Experimenting with local AI: voice-cloning TTS and ComfyUI image workflows
-  > 로컬 AI(음성 복제 TTS, ComfyUI 이미지 워크플로)를 실험하고 있습니다.
+- 🧪 Experimenting with AI models that run on my own PC: speech synthesis from short voice samples, and ComfyUI image workflows
+  > PC에서 직접 돌리는 AI로 짧은 음성 샘플을 쓰는 음성 합성과 ComfyUI 이미지 워크플로를 실험하고 있습니다.
 
----
-
-## 🧠 Tech Stack
+<h3><img src="assets/head/stack.webp" width="100%" alt="Tech Stack · 사용하는 기술"></h3>
 
 ### 🧑‍💻 Web, Backend & More
 Technologies I've used to build web services, apps and tools, with AI tools helping along the way.
@@ -221,9 +218,7 @@ Technologies I've used to build web services, apps and tools, with AI tools help
 
 </details>
 
----
-
-## 🔗 Repositories
+<h3><img src="assets/head/repos.webp" width="100%" alt="Repositories · 저장소"></h3>
 
 **Public**
 - [**gaesubang-app**](https://github.com/devlink-community/gaesubang-app): Flutter study timer I built with my team
@@ -236,9 +231,7 @@ Technologies I've used to build web services, apps and tools, with AI tools help
 Most of my other projects are in private repositories, mainly in the organization [**doggodking-company**](https://github.com/doggodking-company).
 > 그 밖의 프로젝트는 대부분 **doggodking-company** 조직의 비공개 저장소에 있습니다.
 
----
-
-## 📫 Contact
+<h3><img src="assets/head/contact.webp" width="100%" alt="Contact · 연락"></h3>
 
 Feel free to reach me through [GitHub Issues](https://github.com/doggodking/doggodking/issues).
 > [GitHub Issues](https://github.com/doggodking/doggodking/issues)로 편하게 연락 주세요.
