@@ -88,7 +88,7 @@ Client apps I have built, maintained or advised on, all on the App Store today. 
 | **Home&Shopping App** | Hybrid maintenance and full UI refactor for shopping platform<br><sub>쇼핑 플랫폼 하이브리드 유지보수 및 UI 전면 개편</sub> |
 | **TTA / Tota Subway App** | Native iOS app for subway complaints and real-time service<br><sub>지하철 민원 및 실시간 서비스 네이티브 iOS 앱</sub> |
 | **RentOK (SKT)** | Internal iOS app for rental management with full native UI/UX<br><sub>렌탈 관리용 사내 iOS 앱, 전체 네이티브 UI/UX</sub> |
-| **NimblerPad** | Architecture consulting for in-house iOS app<br><sub>사내 iOS 앱 구조 컨설팅</sub> |
+| **NimblerPad** | iPad app that works with sparring equipment<br><sub>스파링 장비와 연동되는 iPad 앱 개발</sub> |
 | **Seoul Metro (Beacon)** | iOS location-based app using subway beacon positioning<br><sub>지하철 비콘 측위를 이용한 iOS 위치 기반 앱</sub> |
 | **Homeplus 4.0 App** | Full redesign of iOS app with hybrid interface rebuild<br><sub>iOS 앱 전면 개편, 하이브리드 인터페이스 재구축</sub> |
 | **Homeplus Clickstream** | Custom iOS integration of marketing and tracking scripts<br><sub>마케팅 및 트래킹 스크립트의 iOS 맞춤 연동</sub> |
