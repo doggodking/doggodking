@@ -13,16 +13,14 @@
   <a href="https://doggodking.app"><img src="assets/head/link.webp" width="260" alt="doggodking.app"></a>
 </p>
 
-<!-- 새 홈페이지를 배포한 뒤 아래 링크의 주석을 해제한다.
 <p align="center">
   <a href="https://doggodking.app/portfolio/"><b>Portfolio · 포트폴리오</b></a> &nbsp;|&nbsp;
   <a href="https://doggodking.app/about/">About · 소개</a> &nbsp;|&nbsp;
   <a href="https://doggodking.app/github/">GitHub activity · GitHub 현황</a>
 </p>
--->
 
 Hi there! I've been developing iOS apps since 2012, and now I also build and run web services, from frontend and backend to data processing. I'm currently working on **NAVER** projects.
-> 안녕하세요! 2012년부터 iOS 앱을 개발해 왔고, 지금은 웹 서비스도 프런트엔드, 백엔드, 데이터 처리까지 맡아 개발하고 운영합니다. 현재 **NAVER** 프로젝트에 참여하고 있습니다.
+> 2012년부터 iOS 앱을 개발해 왔습니다. 웹 서비스의 프런트엔드와 백엔드 개발, 데이터 처리와 운영도 담당합니다. 현재 **NAVER** 프로젝트에 참여하고 있습니다.
 
 <h3><img src="assets/head/name.webp" width="100%" alt="About the Name · 이름"></h3>
 
@@ -37,7 +35,7 @@ He may look lazy and spaced out, but when it comes to code, he works with divine
 
 <a href="https://doloccity.com"><img src="assets/doloc-city.webp" width="100%" alt="Doloc City home page with search, calendar, items, recipes, monsters and residents"></a>
 
-An unofficial guide to the game *Doloc Town*, launched on December 29, 2026 at [doloccity.com](https://doloccity.com). Its data is extracted straight from the game files, and a simulator lets players plan their farm layouts.
+An unofficial guide to the game *Doloc Town*, launched on December 29, 2026 at [doloccity.com](https://doloccity.com). Its item and character data is extracted automatically from the game files, and a simulator lets players plan their farm layouts.
 > 게임 *Doloc Town*의 비공식 정보 사이트로, 2026년 12월 29일에 [doloccity.com](https://doloccity.com)을 오픈했습니다. 게임 파일에서 데이터를 자동으로 추출해 도감을 만들고, 농장 배치를 미리 구성하는 시뮬레이터도 개발했습니다.
 
 <sub>JavaScript, Python, Cloudflare Workers</sub>
@@ -45,12 +43,12 @@ An unofficial guide to the game *Doloc Town*, launched on December 29, 2026 at [
 <a href="https://animdiary.app"><img src="assets/own/anim.webp" width="100%" alt="Anim Diary · Anim 다이어리"></a>
 
 **Anim Diary**: a diary app for couples. You revisit photos and notes of meals and places while exploring a lakeside village. It supports Korean, Chinese and English, and will launch at [animdiary.app](https://animdiary.app).
-> 호숫가 마을의 골목과 가게를 둘러보며 지난 일기를 다시 볼 수 있습니다. 한국어, 중국어, 영어를 지원하며 현재 [출시를 준비하고 있습니다](https://animdiary.app).
+> 식사와 방문 장소의 사진과 기록을 호숫가 마을을 탐색하며 조회하는 커플 다이어리 앱입니다. 한국어, 중국어, 영어를 지원하며 [출시를 준비하고 있습니다](https://animdiary.app).
 
 <img src="assets/own/mbti.webp" width="100%" alt="Developer MBTI · 개발자 MBTI">
 
 **Developer MBTI** (2025): a test that sorts developers into 16 types by their work habits, released in 10 languages. I wrote the questions, designed the scoring logic, built the app and released it on my own. It's no longer on the App Store.
-> 2025년에 10개 언어로 출시했습니다. 문항 작성부터 유형 판정 로직 설계, 앱 개발과 출시까지 혼자 맡았습니다. 현재 App Store에서는 내려받을 수 없습니다.
+> 2025년에 10개 언어로 출시했습니다. 문항 작성, 유형 판정 로직 설계, 앱 개발과 출시를 단독으로 담당했습니다. 현재 App Store에서는 내려받을 수 없습니다.
 
 <a href="https://github.com/devlink-community/gaesubang-app"><img src="assets/own/gaesubang.webp" width="100%" alt="Gaesubang · 개수방"></a>
 
@@ -64,7 +62,7 @@ Tools for data extraction, image analysis, voice and membership management. Most
 
 | Tool | What it does |
 |------|--------------|
-| **Chatdex**<br><sub>Python, Flask</sub> | Extracts customer names, addresses and contact details from KakaoTalk chat files to CSV. Runs entirely on the local PC<br><sub>카카오톡 대화 파일에서 고객 이름, 주소, 연락처를 추출해 CSV로 저장. 모든 처리는 로컬 PC에서 수행</sub> |
+| **Chatdex**<br><sub>Python, Flask</sub> | Extracts customer names, addresses and contact details from KakaoTalk chat files to CSV. Runs entirely on the local PC<br><sub>로컬 PC에서 카카오톡 대화 파일의 고객 이름, 주소, 연락처 추출, CSV 저장</sub> |
 | **Pose analysis**<br><sub>Python, NumPy, Pillow</sub> | Describes a person's pose, hands, legs and camera direction in text, from skeleton, depth map and edge images<br><sub>스켈레톤, 깊이 맵, 윤곽선 이미지를 분석해 인물의 자세, 손과 다리의 형태, 카메라 방향을 텍스트로 출력</sub> |
 | **Voice tools**<br><sub>Python, GPT-SoVITS, Fish Audio S2-Pro</sub> | Separates speech from videos, and synthesizes lines from a short voice sample using existing TTS models<br><sub>영상에서 음성 분리, 기존 TTS 모델과 짧은 음성 샘플을 이용한 대사 합성</sub> |
 | **ComfyUI Workflows**<br><sub>Python</sub> | Image and video generation workflows written and tested in Python<br><sub>Python으로 작성하고 테스트한 이미지, 영상 생성 워크플로</sub> |
@@ -126,17 +124,14 @@ I've worked on the four ABC-MART apps since 2020 and on W Shopping since 2019.
 </p>
 
 I plan the projects and make the final call on releases. I split development with AI agents, and Codex and Gemini cross-review the code Claude writes.
-> 기획과 최종 배포 결정은 직접 담당합니다. 개발은 AI 에이전트와 분담하고, Claude가 작성한 코드는 Codex와 Gemini로 교차 리뷰합니다.
+> 프로젝트를 기획하고 최종 배포 여부를 결정합니다. 개발은 AI 에이전트와 분담하며, Claude가 작성한 코드를 Codex와 Gemini가 각각 리뷰합니다.
 
-Agent work runs on three systems.
-> 에이전트 작업은 다음 세 시스템을 기반으로 운영합니다.
-
-- **onyx**: document search for agents, based on the open-source [Onyx](https://github.com/onyx-dot-app/onyx). Semantic search reduces repeated searches and token usage, and new documents are indexed within a minute. A custom MCP server handles access to originals and attachments, and document storage.
-  > 오픈소스 Onyx 기반의 에이전트용 문서 검색 시스템입니다. 의미 기반 검색으로 반복 검색과 토큰 사용량을 줄이고, 새 문서는 1분 안에 색인합니다. 원본과 첨부 파일 조회, 문서 저장은 자체 개발한 MCP 서버가 처리합니다.
-- **fetchbook**: shared agent rules, skills, hooks and code review procedures. When a mistake recurs, the shared rules are revised, and the changes are distributed to each repository as pull requests.
-  > 여러 프로젝트에 적용하는 공통 에이전트 규칙, 스킬, 훅과 코드 리뷰 절차를 관리합니다. 같은 실수가 반복되면 공통 규칙을 보완하고, 변경 사항을 각 저장소에 PR로 배포합니다.
-- **doghouse**: access control based on GitHub Apps. Each agent has its own App. Requests are validated, then sent to the GitHub API with a token limited to one repository and the permissions it needs. The App's name and icon appear on the agent's work.
-  > 에이전트마다 등록한 GitHub App을 기반으로 권한을 관리합니다. 요청을 검증한 뒤 대상 저장소와 권한을 제한한 토큰으로 GitHub API를 호출하며, 작업 기록에는 해당 App의 이름과 아이콘이 표시됩니다.
+- **onyx**: document search for agents, based on the open-source [Onyx](https://github.com/onyx-dot-app/onyx). It provides semantic search to reduce repeated searches and token usage, and new documents are indexed within a minute. A custom MCP server handles access to originals and attachments, and document storage.
+  > 오픈소스 Onyx 기반의 에이전트용 문서 검색 시스템입니다. 반복 검색과 토큰 사용량을 줄이기 위해 의미 기반 검색을 제공하며, 새 문서는 1분 이내에 색인합니다. 원본과 첨부 파일 조회, 문서 저장은 자체 개발한 MCP 서버가 처리합니다.
+- **fetchbook**: shared agent rules that prevent recurring mistakes, along with skills, hooks and code review procedures. Changes are distributed to each repository as pull requests.
+  > 반복 실수를 방지하는 공통 에이전트 규칙, 스킬, 훅과 코드 리뷰 절차를 관리합니다. 변경 사항은 각 저장소에 PR로 배포합니다.
+- **doghouse**: access control based on GitHub Apps. Each agent has its own App. Requests are validated, then sent to the GitHub API with a token limited to one repository and the permissions it needs. The App's name and icon appear on its commits, pull requests and reviews.
+  > 에이전트마다 등록한 GitHub App을 기반으로 권한을 관리합니다. 요청을 검증한 뒤 대상 저장소와 권한을 제한한 토큰으로 GitHub API를 호출하며, 커밋, PR, 리뷰에는 해당 App의 이름과 아이콘이 표시됩니다.
 
 <h3><img src="assets/head/focus.webp" width="100%" alt="Current Focus · 진행 중인 작업"></h3>
 
@@ -235,7 +230,7 @@ Most of my other projects are in private repositories, mainly in the organizatio
 <h3><img src="assets/head/contact.webp" width="100%" alt="Contact · 연락처"></h3>
 
 Feel free to reach me through [GitHub Issues](https://github.com/doggodking/doggodking/issues).
-> 문의는 [GitHub Issues](https://github.com/doggodking/doggodking/issues)에 남겨 주세요.
+> 문의는 [GitHub Issues](https://github.com/doggodking/doggodking/issues)로 받습니다.
 
 <!-- 방문자 수 카운터 -->
 ![Visitor Count](https://komarev.com/ghpvc/?username=doggodking&color=blue)
