@@ -6,13 +6,13 @@
 <p align="center"><i>가만히 있으면 도태된다. 앞으로 나아가지 않으면 뒤처질 뿐이다.</i></p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Focus-AI%20Agent%20Workflows-CC785C" alt="AI Agent Workflows">
   <img src="https://img.shields.io/badge/Currently-NAVER%20projects-03C75A?logo=naver&logoColor=white" alt="Currently on NAVER projects">
   <img src="https://img.shields.io/badge/Background-iOS%2C%20Flutter-147EFB?logo=swift&logoColor=white" alt="iOS, Flutter">
-  <img src="https://img.shields.io/badge/Focus-AI%20Agent%20Workflows-CC785C" alt="AI Agent Workflows">
 </p>
 
-Hi there! I'm a mobile developer (iOS, Flutter) who builds **development workflows where AI agents do the hands-on work**. My focus is keeping that work consistent, reviewable and safe. I'm currently working on **NAVER** projects.
-> 안녕하세요! iOS, Flutter 모바일 개발자로, **AI 에이전트가 실제 개발을 맡는 작업 환경**을 만들고 있습니다. 에이전트의 작업이 일관되고, 검토할 수 있고, 안전하도록 하는 데 집중합니다. 현재 **NAVER** 프로젝트를 수행하고 있습니다.
+Hi there! I build **development workflows where AI agents do the hands-on work**, and use them to make web services and tools. My focus is keeping that work consistent, reviewable and safe. I come from iOS and Flutter app development, and I'm currently working on **NAVER** projects.
+> 안녕하세요! **AI 에이전트가 실제 개발을 맡는 작업 환경**을 만들고, 그 환경으로 웹 서비스와 도구를 만듭니다. 에이전트의 작업이 일관되고, 검토할 수 있고, 안전하도록 하는 데 집중합니다. iOS와 Flutter 앱 개발을 해 왔으며, 현재 **NAVER** 프로젝트를 수행하고 있습니다.
 
 ## 👑 About the Name
 
@@ -24,36 +24,6 @@ He may look lazy and spaced out, but when it comes to code, he works with divine
 > 평소엔 나태하고 멍청하지만, 일 앞에선 신성하게 임하며 코드의 존엄을 지키는 캐릭터입니다.
 
 <br clear="both">
-
----
-
-## 📱 Apps I've Worked On
-
-<p align="center">
-  <a href="https://apps.apple.com/kr/app/id1622149150"><img src="assets/apps/abc.webp" width="62" alt="ABC-MART" title="ABC-MART"></a>
-  <a href="https://apps.apple.com/kr/app/id1472679606"><img src="assets/apps/art.webp" width="62" alt="A-RT" title="A-RT"></a>
-  <a href="https://apps.apple.com/kr/app/id1622144454"><img src="assets/apps/gs.webp" width="62" alt="GRAND STAGE" title="GRAND STAGE"></a>
-  <a href="https://apps.apple.com/kr/app/id1480466201"><img src="assets/apps/ots.webp" width="62" alt="ON THE SPOT" title="ON THE SPOT"></a>
-  <a href="https://apps.apple.com/kr/app/id1466755724"><img src="assets/apps/oy.webp" width="62" alt="OLIVE YOUNG Global" title="OLIVE YOUNG Global"></a>
-  <a href="https://apps.apple.com/kr/app/id1027284576"><img src="assets/apps/w-ko.webp" width="62" alt="W Shopping" title="W Shopping"></a>
-  <a href="https://apps.apple.com/kr/app/id429151787"><img src="assets/apps/hp.webp" width="62" alt="Homeplus" title="Homeplus"></a>
-  <a href="https://apps.apple.com/kr/app/id687619460"><img src="assets/apps/hns.webp" width="62" alt="Home&amp;Shopping" title="Home&amp;Shopping"></a>
-  <a href="https://apps.apple.com/kr/app/id1037957914"><img src="assets/apps/sc.webp" width="62" alt="Samsung Card Shopping" title="Samsung Card Shopping"></a>
-  <a href="https://apps.apple.com/kr/app/id1599229682"><img src="assets/apps/hc.webp" width="62" alt="Hyundai/Genesis Certified" title="Hyundai/Genesis Certified"></a>
-  <a href="https://apps.apple.com/kr/app/id1174757125"><img src="assets/apps/tota.webp" width="62" alt="Tota Subway" title="Tota Subway"></a>
-</p>
-
-Client apps I have built, maintained or advised on, all on the App Store today. Tap an icon to open its store page. What I did on each one is in [Career](#career).
-> 개발, 유지보수, 기술 자문으로 참여한 고객사 앱 가운데 지금 App Store에 있는 것들입니다. 아이콘을 누르면 스토어 페이지가 열립니다. 앱마다 맡은 일은 [경력](#career)에 있습니다.
-
-## 🌾 Doloc City
-
-<a href="https://doloccity.com"><img src="assets/doloc-city.webp" width="100%" alt="Doloc City home page with search, calendar, items, recipes, monsters and residents"></a>
-
-A fan guide and community site for the game *Doloc Town*, live at [doloccity.com](https://doloccity.com). Game data is extracted automatically and shown in 9 languages, with a map and a farm-layout simulator.
-> 게임 *Doloc Town*의 팬 가이드 겸 커뮤니티 사이트입니다. [doloccity.com](https://doloccity.com)에서 바로 볼 수 있습니다. 게임 자료를 자동으로 추출해 9개 언어로 제공하며, 지도와 농장 배치 시뮬레이터가 있습니다.
-
-<sub>Unofficial fan site. Game artwork belongs to its developer. · 비공식 팬 사이트이며, 게임 그림의 권리는 개발사에 있습니다.</sub>
 
 ---
 
@@ -154,11 +124,20 @@ flowchart LR
 
 ---
 
+## 🌾 Doloc City
+
+<a href="https://doloccity.com"><img src="assets/doloc-city.webp" width="100%" alt="Doloc City home page with search, calendar, items, recipes, monsters and residents"></a>
+
+A fan guide and community site for the game *Doloc Town*, live at [doloccity.com](https://doloccity.com). Game data is extracted automatically and shown in 9 languages, with a map and a farm-layout simulator.
+> 게임 *Doloc Town*의 팬 가이드 겸 커뮤니티 사이트입니다. [doloccity.com](https://doloccity.com)에서 바로 볼 수 있습니다. 게임 자료를 자동으로 추출해 9개 언어로 제공하며, 지도와 농장 배치 시뮬레이터가 있습니다.
+
+<sub>Unofficial fan site. Game artwork belongs to its developer. · 비공식 팬 사이트이며, 게임 그림의 권리는 개발사에 있습니다.</sub>
+
 ## 🧪 Recent Projects (private repositories)
 > 최근 프로젝트 (비공개 저장소)
 
-Beyond mobile (iOS, Flutter), my main field, I used this agent system to finish real projects in web, backend and data processing, areas I never formally studied.
-> 주력 분야인 모바일(iOS, Flutter) 외에, 정식으로 배우지 않은 웹, 백엔드, 데이터 처리 영역까지 이 에이전트 시스템으로 실제 결과물을 완성했습니다.
+Beyond mobile (iOS, Flutter), where I started, I used this agent system to finish real projects in web, backend and data processing, areas I never formally studied.
+> 모바일(iOS, Flutter)에서 쌓은 경험을 바탕으로, 정식으로 배우지 않은 웹, 백엔드, 데이터 처리 영역까지 이 에이전트 시스템으로 실제 결과물을 완성했습니다.
 
 | Project | Description | Stack |
 |--------|-------------|-------|
@@ -168,6 +147,27 @@ Beyond mobile (iOS, Flutter), my main field, I used this agent system to finish 
 | **Doloc City** | Fan guide and community site for the game *Doloc Town*. Game data is extracted automatically and shown in 9 languages, with a map and a farm-layout simulator<br><sub>게임 *Doloc Town*의 팬 가이드 겸 커뮤니티 사이트. 게임 자료를 자동으로 추출해 9개 언어로 제공하며, 지도와 농장 배치 시뮬레이터 포함</sub> | Python, JavaScript |
 | **ComfyUI Workflows** | Image and video generation workflows built from Python code and verified by actually running them<br><sub>Python 코드로 만들고 실제 실행으로 검증하는 이미지와 영상 생성 워크플로</sub> | Python |
 | **Member Point System** | Membership point management with an admin dashboard, automatic point expiration and Excel data migration<br><sub>관리자 대시보드, 포인트 자동 소멸, 엑셀 데이터 이전을 갖춘 멤버십 포인트 관리 시스템</sub> | Next.js, TypeScript, PostgreSQL |
+
+---
+
+## 📱 Apps I've Worked On
+
+<p align="center">
+  <a href="https://apps.apple.com/kr/app/id1622149150"><img src="assets/apps/abc.webp" width="62" alt="ABC-MART" title="ABC-MART"></a>
+  <a href="https://apps.apple.com/kr/app/id1472679606"><img src="assets/apps/art.webp" width="62" alt="A-RT" title="A-RT"></a>
+  <a href="https://apps.apple.com/kr/app/id1622144454"><img src="assets/apps/gs.webp" width="62" alt="GRAND STAGE" title="GRAND STAGE"></a>
+  <a href="https://apps.apple.com/kr/app/id1480466201"><img src="assets/apps/ots.webp" width="62" alt="ON THE SPOT" title="ON THE SPOT"></a>
+  <a href="https://apps.apple.com/kr/app/id1466755724"><img src="assets/apps/oy.webp" width="62" alt="OLIVE YOUNG Global" title="OLIVE YOUNG Global"></a>
+  <a href="https://apps.apple.com/kr/app/id1027284576"><img src="assets/apps/w-ko.webp" width="62" alt="W Shopping" title="W Shopping"></a>
+  <a href="https://apps.apple.com/kr/app/id429151787"><img src="assets/apps/hp.webp" width="62" alt="Homeplus" title="Homeplus"></a>
+  <a href="https://apps.apple.com/kr/app/id687619460"><img src="assets/apps/hns.webp" width="62" alt="Home&amp;Shopping" title="Home&amp;Shopping"></a>
+  <a href="https://apps.apple.com/kr/app/id1037957914"><img src="assets/apps/sc.webp" width="62" alt="Samsung Card Shopping" title="Samsung Card Shopping"></a>
+  <a href="https://apps.apple.com/kr/app/id1599229682"><img src="assets/apps/hc.webp" width="62" alt="Hyundai/Genesis Certified" title="Hyundai/Genesis Certified"></a>
+  <a href="https://apps.apple.com/kr/app/id1174757125"><img src="assets/apps/tota.webp" width="62" alt="Tota Subway" title="Tota Subway"></a>
+</p>
+
+Client apps I have built, maintained or advised on, all on the App Store today. Tap an icon to open its store page. What I did on each one is in [Career](#career).
+> 개발, 유지보수, 기술 자문으로 참여한 고객사 앱 가운데 지금 App Store에 있는 것들입니다. 아이콘을 누르면 스토어 페이지가 열립니다. 앱마다 맡은 일은 [경력](#career)에 있습니다.
 
 ## Career
 > 경력
@@ -220,12 +220,6 @@ Beyond mobile (iOS, Flutter), my main field, I used this agent system to finish 
 ![Skills](https://img.shields.io/badge/Agent-Skills%2C%20Hooks%2C%20Plugins-CC785C)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI%2C%20Self--hosted-2088FF?logo=githubactions&logoColor=white)
 
-### 📱 Mobile & Language
-![Swift](https://img.shields.io/badge/Swift-F54A2A?logo=swift&logoColor=white)
-![Objective-C](https://img.shields.io/badge/Objective--C-438CFC?logo=apple&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-
 ### 🧑‍💻 Shipped with AI assistance
 Stacks I haven't formally studied, but have shipped real work on with agents.
 > 정식으로 배우지는 않았지만, 에이전트와 함께 실제 결과물을 만들어 낸 스택입니다.
@@ -241,6 +235,12 @@ Stacks I haven't formally studied, but have shipped real work on with agents.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+
+### 📱 Mobile & Language
+![Swift](https://img.shields.io/badge/Swift-F54A2A?logo=swift&logoColor=white)
+![Objective-C](https://img.shields.io/badge/Objective--C-438CFC?logo=apple&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 
 ### 🗃️ Database & Storage
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
