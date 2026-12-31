@@ -13,7 +13,7 @@
   <a href="https://doggodking.app"><img src="assets/head/link.webp" width="260" alt="doggodking.app"></a>
 </p>
 
-<!-- 새 홈페이지를 doggodking.app에 올린 뒤 이 주석을 풀어 켠다.
+<!-- 새 홈페이지를 배포한 뒤 아래 링크의 주석을 해제한다.
 <p align="center">
   <a href="https://doggodking.app/portfolio/"><b>Portfolio · 포트폴리오</b></a> &nbsp;|&nbsp;
   <a href="https://doggodking.app/about/">About · 소개</a> &nbsp;|&nbsp;
@@ -21,8 +21,8 @@
 </p>
 -->
 
-Hi there! I build and run web services, apps and tools. I've been developing iOS apps since 2012, and now also work on web, backend and data processing. I'm currently on **NAVER** projects.
-> 안녕하세요! 웹 서비스와 앱, 도구를 만들고 운영합니다. 2012년부터 iOS 앱을 개발해 왔고, 지금은 웹과 백엔드, 데이터 처리도 합니다. 현재 **NAVER** 프로젝트를 하고 있습니다.
+Hi there! I've been developing iOS apps since 2012, and now I also build and run web services, from frontend and backend to data processing. I'm currently working on **NAVER** projects.
+> 안녕하세요! 2012년부터 iOS 앱을 개발해 왔고, 지금은 웹 서비스도 프런트엔드, 백엔드, 데이터 처리까지 맡아 개발하고 운영합니다. 현재 **NAVER** 프로젝트에 참여하고 있습니다.
 
 <h3><img src="assets/head/name.webp" width="100%" alt="About the Name · 이름"></h3>
 
@@ -31,45 +31,45 @@ Hi there! I build and run web services, apps and tools. I've been developing iOS
 He may look lazy and spaced out, but when it comes to code, he works with divine focus and dignity.
 > 평소엔 나태하고 멍청하지만, 일 앞에선 신성하게 임하며 코드의 존엄을 지키는 캐릭터입니다.
 
-<h3><img src="assets/head/apps.webp" width="100%" alt="My Apps · 앱"></h3>
+<h3><img src="assets/head/apps.webp" width="100%" alt="Projects · 프로젝트"></h3>
 
 <a href="https://doloccity.com"><img src="assets/own/doloc.webp" width="100%" alt="Doloc City · 돌록시티, in 9 languages"></a>
 
 <a href="https://doloccity.com"><img src="assets/doloc-city.webp" width="100%" alt="Doloc City home page with search, calendar, items, recipes, monsters and residents"></a>
 
-An unofficial fan guide to the game *Doloc Town* in 9 languages, opened on December 29, 2026 at [doloccity.com](https://doloccity.com). It has items, recipes, residents, monsters, maps and a farm layout simulator.
-> 게임 *Doloc Town*의 비공식 팬 가이드입니다. 2026년 12월 29일 [doloccity.com](https://doloccity.com)에서 열었고 9개 언어를 지원합니다. 아이템, 레시피, 주민, 몬스터, 지도와 농장 배치 시뮬레이터가 있습니다.
+An unofficial guide to the game *Doloc Town*, launched on December 29, 2026 at [doloccity.com](https://doloccity.com). Its data is extracted straight from the game files, and a simulator lets players plan their farm layouts.
+> 게임 *Doloc Town*의 비공식 정보 사이트로, 2026년 12월 29일에 [doloccity.com](https://doloccity.com)을 오픈했습니다. 게임 파일에서 데이터를 자동으로 추출해 도감을 만들고, 농장 배치를 미리 짜 보는 시뮬레이터도 개발했습니다.
 
 <sub>JavaScript, Python, Cloudflare Workers</sub>
 
 <a href="https://animdiary.app"><img src="assets/own/anim.webp" width="100%" alt="Anim Diary · Anim 다이어리"></a>
 
-**Anim Diary**: a diary app for couples. Photos and notes about meals and places appear in the streets and shops of a lakeside village. In Korean, Chinese and English, opening soon at [animdiary.app](https://animdiary.app).
-> 사진과 글로 남긴 기록이 호숫가 마을의 골목과 가게에 나타납니다. 한국어, 중국어, 영어를 지원하고, [animdiary.app](https://animdiary.app)에서 오픈을 준비하고 있습니다.
+**Anim Diary**: a diary app for couples. You revisit photos and notes of meals and places while exploring a lakeside village. It supports Korean, Chinese and English, and will launch at [animdiary.app](https://animdiary.app).
+> 호숫가 마을의 골목과 가게를 둘러보며 지난 일기를 다시 볼 수 있습니다. 한국어, 중국어, 영어를 지원하며 현재 [출시를 준비하고 있습니다](https://animdiary.app).
 
 <img src="assets/own/mbti.webp" width="100%" alt="Developer MBTI · 개발자 MBTI">
 
-**Developer MBTI** (2025): a test that sorts developers into 16 types by their work habits, in 10 languages. I wrote the questions, designed the scoring, built the app and released it on my own. No longer on the App Store.
-> 2025년 출시, 10개 언어 지원. 질문과 채점 방식부터 앱 개발, 스토어 출시까지 혼자 했습니다. App Store 판매는 종료했습니다.
+**Developer MBTI** (2025): a test that sorts developers into 16 types by their work habits, released in 10 languages. I wrote the questions, designed the scoring logic, built the app and released it on my own. It's no longer on the App Store.
+> 2025년에 10개 언어로 출시했습니다. 문항 작성부터 유형 판정 로직 설계, 앱 개발과 출시까지 혼자 맡았습니다. 현재 App Store에서는 내려받을 수 없습니다.
 
 <a href="https://github.com/devlink-community/gaesubang-app"><img src="assets/own/gaesubang.webp" width="100%" alt="Gaesubang · 개수방"></a>
 
-**Gaesubang** (2025, team project): a group timer that shows who is studying right now. As tech lead, I designed the architecture, set the development standards and built the timer. [Source code](https://github.com/devlink-community/gaesubang-app)
-> 2025년 팀 프로젝트. 그룹에서 지금 누가 공부하고 있는지 볼 수 있습니다. 기술 팀장으로 앱 구조와 개발 기준을 정하고 타이머를 개발했습니다. [소스 코드](https://github.com/devlink-community/gaesubang-app)
+**Gaesubang** (2025): a group study timer built by a team. As tech lead, I designed the app architecture, set the coding conventions and built the timer. [Source code](https://github.com/devlink-community/gaesubang-app)
+> 2025년 팀 프로젝트로, 기술 팀장을 맡아 앱 아키텍처를 설계하고 개발 규칙을 정했습니다. 그룹 타이머 기능도 구현했습니다. [소스 코드](https://github.com/devlink-community/gaesubang-app)
 
 <h3><img src="assets/head/tools.webp" width="100%" alt="Tools · 도구"></h3>
 
-Programs for sorting data, analyzing images, working with voice and managing memberships. Most are in private repositories.
-> 데이터 정리, 이미지 분석, 음성, 회원 관리에 쓰는 프로그램입니다. 저장소는 대부분 비공개입니다.
+Tools for data extraction, image analysis, voice and membership management. Most are in private repositories.
+> 데이터 추출, 이미지 분석, 음성 처리, 회원 관리용 도구입니다. 저장소는 대부분 비공개입니다.
 
 | Tool | What it does |
 |------|--------------|
-| **Chatdex**<br><sub>Python, Flask</sub> | Extracts customer names, addresses and contact details from KakaoTalk chat files and saves them as CSV. Chats are processed only on the PC<br><sub>카카오톡 대화 파일에서 고객의 이름, 주소, 연락처를 찾아 CSV로 정리. 대화 내용은 PC에서만 처리</sub> |
-| **Pose analysis**<br><sub>Python, NumPy, Pillow</sub> | Describes a person's pose, hand and leg positions and camera angle in words, from skeleton, depth and outline images<br><sub>인물의 뼈대, 깊이, 외곽선 이미지를 보고 자세, 손과 다리의 모양, 카메라 방향을 글로 설명</sub> |
-| **Voice tools**<br><sub>Python, GPT-SoVITS, Fish Audio S2-Pro</sub> | Extracts speech from videos, and synthesizes lines in the voice of a short sample using existing models<br><sub>영상에서 말소리만 추출해 저장. 짧은 음성 샘플의 목소리로 대사 합성</sub> |
-| **ComfyUI Workflows**<br><sub>Python</sub> | Image and video generation workflows built from Python code and verified by running them<br><sub>Python 코드로 만들고 실제로 실행해 검증한 이미지와 영상 생성 워크플로</sub> |
-| **Member Point System**<br><sub>Next.js, TypeScript, PostgreSQL</sub> | Manages membership points through an admin dashboard, with automatic point expiration and Excel data import<br><sub>관리자 화면, 포인트 자동 소멸, 엑셀 데이터 가져오기 기능이 있는 멤버십 포인트 관리 시스템</sub> |
-| **SocialBack**<br><sub>Python, FastAPI, React</sub> | Backs up social media posts, photos and videos to a PC<br><sub>소셜 미디어의 게시물과 사진, 영상을 PC에 백업</sub> |
+| **Chatdex**<br><sub>Python, Flask</sub> | Extracts customer names, addresses and contact details from KakaoTalk chat files to CSV. Runs entirely on the local PC<br><sub>카카오톡 대화 파일에서 고객 이름, 주소, 연락처를 추출해 CSV로 저장. 모든 처리는 로컬 PC에서 수행</sub> |
+| **Pose analysis**<br><sub>Python, NumPy, Pillow</sub> | Describes a person's pose, hands, legs and camera direction in text, from skeleton, depth map and edge images<br><sub>스켈레톤, 깊이 맵, 윤곽선 이미지를 분석해 인물의 자세, 손과 다리의 모양, 카메라 방향을 텍스트로 출력</sub> |
+| **Voice tools**<br><sub>Python, GPT-SoVITS, Fish Audio S2-Pro</sub> | Separates speech from videos, and synthesizes lines from a short voice sample using existing TTS models<br><sub>영상에서 음성 분리, 기존 TTS 모델과 짧은 음성 샘플을 이용한 대사 합성</sub> |
+| **ComfyUI Workflows**<br><sub>Python</sub> | Image and video generation workflows written and tested in Python<br><sub>Python으로 작성하고 테스트한 이미지, 영상 생성 워크플로</sub> |
+| **Member Point System**<br><sub>Next.js, TypeScript, PostgreSQL</sub> | Admin dashboard for membership points, automatic point expiration and Excel data migration<br><sub>관리자 페이지, 포인트 자동 소멸, 엑셀 데이터 이전</sub> |
+| **SocialBack**<br><sub>Python, FastAPI, React</sub> | Backs up social media posts, photos and videos to a PC<br><sub>SNS 게시물, 사진, 영상을 PC에 백업</sub> |
 
 <h3><img src="assets/head/client.webp" width="100%" alt="Client Apps · 담당 앱"></h3>
 
@@ -88,32 +88,32 @@ I've worked on the four ABC-MART apps since 2020 and on W Shopping since 2019.
 
 | Project | What I did |
 |---------|------------|
-| **NAVER** *(SocialApps, 3top)*<br><sub>2025.10 – present</sub> | Operation of the NAVER advertising platform<br><sub>네이버 광고 플랫폼 운영</sub> |
-| **Log and review analysis tools**<br><sub>started 2025.10</sub> | Automated log analysis and reporting, designed a review analysis API and the architecture of a YouTube review analysis system<br><sub>로그 분석과 보고서 작성 자동화, 리뷰 분석 API 설계, YouTube 리뷰 분석 구조 설계</sub> |
-| **ABC-MART, A-RT, GRAND STAGE, ON THE SPOT**<br><sub>2020.06 – present</sub> | Develop and maintain four iOS apps, connecting their web stores with iPhone features<br><sub>iOS 앱 네 개의 개발과 운영, 웹 쇼핑 화면과 iPhone 기능 연결</sub> |
-| **W Shopping**<br><sub>2019.03 – present</sub> | Built the native live video player, improved stability and maintained the app<br><sub>방송 영상을 재생하는 네이티브 플레이어 개발, 앱 안정성 개선과 운영</sub> |
-| **Hyundai/Genesis Certified Used Cars** *(Hyundai AutoEver)*<br><sub>2021.11 – 2023.05</sub> | Helped develop the native iOS app for used car listings, integrated server APIs and shared modules<br><sub>중고차 매물을 보여 주는 네이티브 iOS 앱 개발 참여, 서버 API와 공통 모듈 연동</sub> |
-| **Olive Young Global**<br><sub>2021.05 – 2024.08</sub> | Maintained the iOS app, added Face ID login, updated the permission guide and Japanese text<br><sub>iOS 앱 운영, Face ID 로그인 추가, 권한 안내 화면과 일본어 문구 수정</sub> |
-| **KORAIL Minwon Talk**<br><sub>2020.04 – 2020.05</sub> | Technical advice on iOS app development<br><sub>코레일 민원톡 iOS 앱 개발 자문</sub> |
+| **NAVER** *(SocialApps, 3top)*<br><sub>2025.10 – present</sub> | Operating the NAVER advertising platform<br><sub>네이버 광고 플랫폼 운영</sub> |
+| **Log and review analysis tools**<br><sub>started 2025.10</sub> | Automated log analysis and reporting. Designed a review analysis API and the architecture of a YouTube review analysis system<br><sub>로그 분석과 보고서 작성 자동화, 리뷰 분석 API와 YouTube 리뷰 분석 시스템 아키텍처 설계</sub> |
+| **ABC-MART, A-RT, GRAND STAGE, ON THE SPOT**<br><sub>2020.06 – present</sub> | Developing and maintaining four iOS apps, integrating web views with native features<br><sub>iOS 앱 4종 개발과 운영, 웹뷰와 네이티브 기능 연동</sub> |
+| **W Shopping**<br><sub>2019.03 – present</sub> | Built a native player for live broadcasts. Improving stability and maintaining the app<br><sub>방송용 네이티브 플레이어 개발, 앱 안정성 개선, 운영</sub> |
+| **Hyundai/Genesis Certified Used Cars** *(Hyundai AutoEver)*<br><sub>2021.11 – 2023.05</sub> | Helped develop the native iOS app and integrated server APIs and shared modules<br><sub>네이티브 iOS 앱 개발 참여, 서버 API와 공통 모듈 연동</sub> |
+| **Olive Young Global**<br><sub>2021.05 – 2024.08</sub> | Maintained the iOS app, added Face ID login, updated the permissions screen and Japanese text<br><sub>iOS 앱 운영, Face ID 로그인 추가, 권한 안내 화면과 일본어 문구 수정</sub> |
+| **KORAIL Minwon Talk**<br><sub>2020.04 – 2020.05</sub> | Provided technical advice on iOS app development<br><sub>코레일 민원톡 iOS 앱 개발 자문</sub> |
 | **KHONS** *(Lotte Rental)*<br><sub>2020.02 – 2021.04</sub> | Maintained the iOS app<br><sub>롯데렌탈 iOS 앱 운영</sub> |
-| **Home&Shopping**<br><sub>2017.02 – 2020.03</sub> | Maintained the hybrid iOS app, redesigned the full UI and built voice search<br><sub>하이브리드 iOS 앱 유지보수, 화면 전면 개편, 음성 검색 개발</sub> |
+| **Home&Shopping**<br><sub>2017.02 – 2020.03</sub> | Maintained the hybrid iOS app, redesigned the entire UI and built voice search<br><sub>하이브리드 iOS 앱 유지보수, UI 전면 개편, 음성 검색 기능 개발</sub> |
 
 <details>
-<summary><b>2012 – 2017</b> · 이전 경력 보기</summary>
+<summary><b>2012 – 2017</b> · 이전 경력</summary>
 
 | Project | What I did |
 |---------|------------|
-| **NimblerPad**<br><sub>2017.11 – 2017.12</sub> | iPad app that works with sparring equipment<br><sub>스파링 장비와 연동되는 iPad 앱 개발</sub> |
-| **T Master** *(SKT)*<br><sub>2017.02</sub> | Updated sharing, coupons, logout and push notifications in the English learning iOS app<br><sub>영어 학습 iOS 앱의 공유 기능, 쿠폰 화면, 로그아웃 기능, 푸시 알림 수정</sub> |
-| **RentOK** *(SKT)*<br><sub>2016.12 – 2017.02</sub> | Internal iOS app for rental work<br><sub>렌털 업무용 사내 iOS 앱 개발</sub> |
-| **Seoul Metro subway app**<br><sub>2016.06 – 2016.11</sub> | iOS app with a subway map and train locations<br><sub>노선도와 열차 위치를 보여 주는 iOS 앱 개발</sub> |
-| **Seoul Metro Beacon**<br><sub>started 2016.06</sub> | iOS app that locates users by station beacons<br><sub>역에 설치된 비콘으로 이용자의 위치를 찾는 iOS 앱 개발</sub> |
-| **Tota Subway** *(TTA)* | Native iOS app for subway complaints and real-time information<br><sub>또타지하철. 지하철 민원 접수와 실시간 정보를 제공하는 네이티브 iOS 앱 개발</sub> |
-| **Homeplus 4.0, Clickstream**<br><sub>2015.11 – 2016.04</sub> | Rebuilt the link between app and web in a full redesign, then integrated behavior analytics and marketing tools<br><sub>앱 전면 개편 때 앱과 웹을 연결하는 구조 재개발, 이용자 행동 분석과 마케팅 도구 연동</sub> |
-| **Samsung Card Shopping**<br><sub>2015.10 – 2015.11</sub> | Native iOS app issue resolution and technical consulting<br><sub>네이티브 iOS 앱 문제 해결과 기술 자문</sub> |
-| **SkyMobis NVR** *(NVT Client)*<br><sub>2014.12 – 2015.02</sub> | iOS app for ONVIF network video recorders<br><sub>ONVIF 표준을 쓰는 네트워크 영상 녹화기용 iOS 앱 개발</sub> |
-| **RemoteCamPlus** *(SkyMobis U.S.)*<br><sub>2013.04 – 2014.09</sub> | iPhone app for watching CCTV through an Android set-top box<br><sub>CCTV용 안드로이드 셋톱에 연결해 영상을 보는 iPhone 앱 개발</sub> |
-| **EasyNetTouchHD**<br><sub>2012.12 – 2013.04</sub> | IP camera viewer for iOS, released in the U.S.<br><sub>미국 시장에 출시한 IP 카메라 뷰어 앱 개발</sub> |
+| **NimblerPad**<br><sub>2017.11 – 2017.12</sub> | Developed an iPad app that works with sparring equipment<br><sub>스파링 장비 연동 iPad 앱 개발</sub> |
+| **T Master** *(SKT)*<br><sub>2017.02</sub> | Updated sharing and logout, the coupon screen and push notifications in an English learning app<br><sub>영어 학습 iOS 앱의 공유, 로그아웃, 쿠폰 화면, 푸시 알림 수정</sub> |
+| **RentOK** *(SKT)*<br><sub>2016.12 – 2017.02</sub> | Developed an internal iOS app for rental operations<br><sub>사내 렌털 업무용 iOS 앱 개발</sub> |
+| **Seoul Metro subway app**<br><sub>2016.06 – 2016.11</sub> | Developed an iOS app with a subway map and train locations<br><sub>지하철 노선도, 열차 위치 조회 iOS 앱 개발</sub> |
+| **Seoul Metro Beacon**<br><sub>started 2016.06</sub> | Developed an iOS app that locates users with beacons in subway stations<br><sub>지하철역 비콘 기반 위치 확인 iOS 앱 개발</sub> |
+| **Tota Subway** *(TTA)* | Developed a native iOS app for filing subway complaints and checking real-time information<br><sub>또타지하철 네이티브 iOS 앱 개발, 민원 접수와 실시간 정보 조회</sub> |
+| **Homeplus 4.0, Clickstream**<br><sub>2015.11 – 2016.04</sub> | Rebuilt the app and web integration in a full redesign, then integrated behavior analytics and marketing tools<br><sub>앱 전면 개편, 앱과 웹 연동 구조 재구축, 사용자 행동 분석과 마케팅 도구 연동</sub> |
+| **Samsung Card Shopping**<br><sub>2015.10 – 2015.11</sub> | Resolved issues in the native iOS app and provided technical consulting<br><sub>네이티브 iOS 앱 이슈 해결, 기술 자문</sub> |
+| **SkyMobis NVR** *(NVT Client)*<br><sub>2014.12 – 2015.02</sub> | Developed an iOS app for ONVIF network video recorders<br><sub>ONVIF 지원 NVR용 iOS 앱 개발</sub> |
+| **RemoteCamPlus** *(SkyMobis U.S.)*<br><sub>2013.04 – 2014.09</sub> | Developed an iPhone CCTV viewer that connects through an Android set-top box<br><sub>안드로이드 셋톱박스 연동 iPhone CCTV 뷰어 개발</sub> |
+| **EasyNetTouchHD**<br><sub>2012.12 – 2013.04</sub> | Developed an IP camera viewer for iOS, released in the U.S.<br><sub>iOS용 IP 카메라 뷰어 개발, 미국 출시</sub> |
 
 </details>
 
@@ -125,32 +125,32 @@ I've worked on the four ABC-MART apps since 2020 and on W Shopping since 2019.
   <img src="assets/steps/merge.webp" width="32%" alt="The crowned Shiba pulls the lever that opens the track to the castle">
 </p>
 
-I decide what to build and when it goes public. I share the development with AI agents, and Codex and Gemini review the code Claude writes.
-> 무엇을 만들고 언제 공개할지는 제가 정합니다. 개발은 AI 에이전트와 나눠 하고, Claude가 쓴 코드는 Codex와 Gemini가 검토합니다.
+I plan the projects and make the final call on releases. I split development with AI agents, and Codex and Gemini cross-review the code Claude writes.
+> 기획과 최종 배포 결정은 제가 합니다. 개발은 AI 에이전트와 분담하고, Claude가 작성한 코드는 Codex와 Gemini로 교차 리뷰합니다.
 
-I use three tools to work with the agents.
-> 에이전트와 일할 때 쓰는 도구는 세 가지입니다.
+To keep that work reliable, I run three systems.
+> 이 과정에 필요한 시스템 세 가지를 구축해 운영합니다.
 
-- **onyx**: document search for agents. It finds passages by meaning, not just by matching words, so agents search less often and use fewer tokens. New documents are searchable within a minute. Search runs on the open-source [Onyx](https://github.com/onyx-dot-app/onyx), and an MCP server I built opens originals and attachments and saves new documents.
-  > 에이전트용 문서 검색. 단어가 달라도 뜻이 가까운 대목을 찾아 주어 검색 횟수와 토큰 사용량이 줄어듭니다. 새 문서는 1분 안에 검색됩니다. 검색은 오픈소스 Onyx로 하고, 원본과 첨부 파일을 열고 새 문서를 저장하는 MCP 서버를 만들어 붙였습니다.
-- **fetchbook**: shared development rules. A rule changed in one place goes out to every project as a pull request.
-  > 개발 규칙 관리. 규칙을 한곳에서 고치면 프로젝트마다 PR이 자동으로 올라갑니다.
-- **doghouse**: accounts and permissions for agents. Each agent has its own GitHub account and gets temporary access to only the repository it works on.
-  > 에이전트의 계정과 권한 관리. 에이전트마다 GitHub 계정이 따로 있고, 작업할 저장소의 권한만 잠시 받습니다.
+- **onyx**: document search for agents, running on the open-source [Onyx](https://github.com/onyx-dot-app/onyx). I use its semantic search to cut down on repeated searches and the tokens spent reading long documents. New documents are searchable within a minute. I built an MCP server for opening originals and attachments and saving new documents.
+  > 에이전트가 긴 문서를 통째로 읽느라 쓰는 토큰과 반복 검색을 줄이려고 오픈소스 Onyx의 의미 기반 검색을 붙였습니다. 새 문서는 저장 후 1분 안에 검색됩니다. 원본과 첨부 파일 조회, 문서 저장을 위한 MCP 서버는 직접 개발했습니다.
+- **fetchbook**: shared development rules for every project. When a rule changes, it opens a pull request in each project automatically.
+  > 공통 개발 규칙을 수정하면 각 프로젝트에 변경 사항을 반영하는 PR을 자동으로 생성합니다.
+- **doghouse**: separate GitHub accounts for each agent, with temporary access limited to the repository it is working on.
+  > 에이전트별로 GitHub 계정을 분리하고, 작업 중인 저장소에만 임시 권한을 부여합니다.
 
-<h3><img src="assets/head/focus.webp" width="100%" alt="Current Focus · 진행 중"></h3>
+<h3><img src="assets/head/focus.webp" width="100%" alt="Current Focus · 진행 중인 작업"></h3>
 
 - 🌾 Updating Doloc City and preparing to launch Anim Diary
-  > 돌록시티를 업데이트하고 Anim 다이어리의 오픈을 준비하고 있습니다.
+  > 돌록시티 업데이트, Anim 다이어리 출시 준비
 - 🧪 Testing speech synthesis and ComfyUI image workflows on my own PC
-  > PC에서 음성 합성과 ComfyUI 이미지 워크플로를 실험하고 있습니다.
+  > 개인 PC에서 음성 합성과 ComfyUI 이미지 생성 워크플로 테스트
 
-<h3><img src="assets/head/stack.webp" width="100%" alt="Tech Stack · 기술"></h3>
+<h3><img src="assets/head/stack.webp" width="100%" alt="Tech Stack · 기술 스택"></h3>
 
-I write client iOS apps in Swift and Objective-C, and my own projects mostly in Python, JavaScript and TypeScript.
-> 회사에서 맡은 iOS 앱은 Swift와 Objective-C로, 개인 프로젝트는 주로 Python, JavaScript, TypeScript로 개발합니다.
+The client apps above are written in Swift and Objective-C. My own projects are mostly Python, JavaScript and TypeScript.
+> 담당 앱은 Swift와 Objective-C로, 개인 프로젝트는 주로 Python, JavaScript, TypeScript로 개발합니다.
 
-### 🧑‍💻 Web, Backend & More
+### 🧑‍💻 Web & Backend
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
@@ -159,19 +159,19 @@ I write client iOS apps in Swift and Objective-C, and my own projects mostly in 
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)
-![React Native](https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB)
-![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
-### 📱 Mobile & Language
+### 📱 Mobile
+![React Native](https://img.shields.io/badge/React%20Native-20232A?logo=react&logoColor=61DAFB)
+![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F54A2A?logo=swift&logoColor=white)
 ![Objective-C](https://img.shields.io/badge/Objective--C-438CFC?logo=apple&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
 
-### 🗃️ Database & Storage
+### 🗃️ Databases
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
@@ -189,9 +189,9 @@ I write client iOS apps in Swift and Objective-C, and my own projects mostly in 
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-CI%2C%20Self--hosted-2088FF?logo=githubactions&logoColor=white)
 
 <details>
-<summary><b>Tools, collaboration and SDKs · 도구, 협업, SDK</b></summary>
+<summary><b>Development tools and SDKs · 개발 도구, SDK</b></summary>
 
-### ⚙️ Tools I Use
+### ⚙️ Development Tools
 
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?logo=xcode&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?logo=android-studio&logoColor=white)
@@ -209,7 +209,7 @@ I write client iOS apps in Swift and Objective-C, and my own projects mostly in 
 ![Redmine](https://img.shields.io/badge/Redmine-B32024?logo=redmine&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?logo=jira&logoColor=white)
 
-### 📦 SDK & Libraries Experience
+### 📦 SDKs & Libraries
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 > Crashlytics, Analytics, Messaging (FCM)
@@ -222,20 +222,20 @@ I write client iOS apps in Swift and Objective-C, and my own projects mostly in 
 <h3><img src="assets/head/repos.webp" width="100%" alt="Repositories · 저장소"></h3>
 
 **Public**
-- [**gaesubang-app**](https://github.com/devlink-community/gaesubang-app): Flutter study timer I built with my team
-  > 팀원들과 함께 개발한 Flutter 스터디 타이머 앱
+- [**gaesubang-app**](https://github.com/devlink-community/gaesubang-app): group study timer in Flutter
+  > Flutter 그룹 스터디 타이머
 - [**royal-dart-bone**](https://github.com/doggodking/royal-dart-bone): reusable Dart snippets
-  > 다시 쓸 수 있는 Dart 코드 모음
+  > 재사용할 Dart 스니펫 모음
 - [**search_image**](https://github.com/doggodking/search_image): Flutter image search app built with MVVM and Clean Architecture
   > MVVM과 Clean Architecture로 만든 Flutter 이미지 검색 앱
 
 Most of my other projects are in private repositories, mainly in the organization [**doggodking-company**](https://github.com/doggodking-company).
-> 그 밖의 프로젝트는 대부분 **doggodking-company** 조직의 비공개 저장소에 있습니다.
+> 나머지 프로젝트는 대부분 비공개이며, 주로 **doggodking-company**에서 관리합니다.
 
 <h3><img src="assets/head/contact.webp" width="100%" alt="Contact · 연락처"></h3>
 
 Feel free to reach me through [GitHub Issues](https://github.com/doggodking/doggodking/issues).
-> [GitHub Issues](https://github.com/doggodking/doggodking/issues)로 편하게 연락 주세요.
+> 문의는 [GitHub Issues](https://github.com/doggodking/doggodking/issues)에 남겨 주세요.
 
 <!-- 방문자 수 카운터 -->
 ![Visitor Count](https://komarev.com/ghpvc/?username=doggodking&color=blue)
