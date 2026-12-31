@@ -95,7 +95,7 @@ Client apps I have built, maintained or advised on, all on the App Store today. 
 | **Samsung Card Shopping App** | Native iOS app issue resolution and tech consulting<br><sub>네이티브 iOS 앱 이슈 해결 및 기술 컨설팅</sub> |
 | **RemoteCamPlus (SkyMobis)** | Native IP camera viewer app for SkyMobis U.S. branch<br><sub>SkyMobis 미국 지사용 네이티브 IP 카메라 뷰어 앱</sub> |
 | **EasyNetTouchHD** | IP camera viewer app for U.S. market (legacy)<br><sub>미국 시장용 IP 카메라 뷰어 앱 (레거시)</sub> |
-| **NVT Client (Durumi)** | iOS Onvif client paired with custom Android/Linux server stack<br><sub>자체 Android/Linux 서버와 연동하는 iOS Onvif 클라이언트</sub> |
+| **NVT Client (SkyMobis)** | iOS Onvif client paired with custom Android/Linux server stack<br><sub>자체 Android/Linux 서버와 연동하는 iOS Onvif 클라이언트</sub> |
 
 ---
 
