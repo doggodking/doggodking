@@ -38,7 +38,7 @@ He may look lazy and spaced out, but when it comes to code, he works with divine
 <a href="https://doloccity.com"><img src="assets/doloc-city.webp" width="100%" alt="Doloc City home page with search, calendar, items, recipes, monsters and residents"></a>
 
 An unofficial guide to the game *Doloc Town*, launched on December 29, 2026 at [doloccity.com](https://doloccity.com). Its data is extracted straight from the game files, and a simulator lets players plan their farm layouts.
-> 게임 *Doloc Town*의 비공식 정보 사이트로, 2026년 12월 29일에 [doloccity.com](https://doloccity.com)을 오픈했습니다. 게임 파일에서 데이터를 자동으로 추출해 도감을 만들고, 농장 배치를 미리 짜 보는 시뮬레이터도 개발했습니다.
+> 게임 *Doloc Town*의 비공식 정보 사이트로, 2026년 12월 29일에 [doloccity.com](https://doloccity.com)을 오픈했습니다. 게임 파일에서 데이터를 자동으로 추출해 도감을 만들고, 농장 배치를 미리 구성하는 시뮬레이터도 개발했습니다.
 
 <sub>JavaScript, Python, Cloudflare Workers</sub>
 
@@ -65,7 +65,7 @@ Tools for data extraction, image analysis, voice and membership management. Most
 | Tool | What it does |
 |------|--------------|
 | **Chatdex**<br><sub>Python, Flask</sub> | Extracts customer names, addresses and contact details from KakaoTalk chat files to CSV. Runs entirely on the local PC<br><sub>카카오톡 대화 파일에서 고객 이름, 주소, 연락처를 추출해 CSV로 저장. 모든 처리는 로컬 PC에서 수행</sub> |
-| **Pose analysis**<br><sub>Python, NumPy, Pillow</sub> | Describes a person's pose, hands, legs and camera direction in text, from skeleton, depth map and edge images<br><sub>스켈레톤, 깊이 맵, 윤곽선 이미지를 분석해 인물의 자세, 손과 다리의 모양, 카메라 방향을 텍스트로 출력</sub> |
+| **Pose analysis**<br><sub>Python, NumPy, Pillow</sub> | Describes a person's pose, hands, legs and camera direction in text, from skeleton, depth map and edge images<br><sub>스켈레톤, 깊이 맵, 윤곽선 이미지를 분석해 인물의 자세, 손과 다리의 형태, 카메라 방향을 텍스트로 출력</sub> |
 | **Voice tools**<br><sub>Python, GPT-SoVITS, Fish Audio S2-Pro</sub> | Separates speech from videos, and synthesizes lines from a short voice sample using existing TTS models<br><sub>영상에서 음성 분리, 기존 TTS 모델과 짧은 음성 샘플을 이용한 대사 합성</sub> |
 | **ComfyUI Workflows**<br><sub>Python</sub> | Image and video generation workflows written and tested in Python<br><sub>Python으로 작성하고 테스트한 이미지, 영상 생성 워크플로</sub> |
 | **Member Point System**<br><sub>Next.js, TypeScript, PostgreSQL</sub> | Admin dashboard for membership points, automatic point expiration and Excel data migration<br><sub>관리자 페이지, 포인트 자동 소멸, 엑셀 데이터 이전</sub> |
@@ -126,17 +126,17 @@ I've worked on the four ABC-MART apps since 2020 and on W Shopping since 2019.
 </p>
 
 I plan the projects and make the final call on releases. I split development with AI agents, and Codex and Gemini cross-review the code Claude writes.
-> 기획과 최종 배포 결정은 제가 합니다. 개발은 AI 에이전트와 분담하고, Claude가 작성한 코드는 Codex와 Gemini로 교차 리뷰합니다.
+> 기획과 최종 배포 결정은 직접 담당합니다. 개발은 AI 에이전트와 분담하고, Claude가 작성한 코드는 Codex와 Gemini로 교차 리뷰합니다.
 
 Agent work runs on three systems.
 > 에이전트 작업은 다음 세 시스템을 기반으로 운영합니다.
 
 - **onyx**: document search for agents, based on the open-source [Onyx](https://github.com/onyx-dot-app/onyx). Semantic search reduces repeated searches and token usage, and new documents are indexed within a minute. A custom MCP server handles access to originals and attachments, and document storage.
   > 오픈소스 Onyx 기반의 에이전트용 문서 검색 시스템입니다. 의미 기반 검색으로 반복 검색과 토큰 사용량을 줄이고, 새 문서는 1분 안에 색인합니다. 원본과 첨부 파일 조회, 문서 저장은 자체 개발한 MCP 서버가 처리합니다.
-- **fetchbook**: agent rules, skills, hooks and code review procedures, managed in one repository. Rules that keep agents from repeating mistakes are distributed to each repository as pull requests.
-  > 에이전트 규칙, 스킬, 훅과 코드 리뷰 절차를 한 저장소에서 관리합니다. 반복되는 실수는 규칙으로 정리해 각 저장소에 PR로 배포합니다.
-- **doghouse**: a GitHub App for each agent. Repository access is controlled by the App's permissions, and the App's name and icon appear on the agent's work.
-  > 에이전트마다 GitHub App을 두고, App에 부여한 권한으로 저장소 접근 범위를 제어합니다. 작업 기록에는 해당 App의 이름과 아이콘이 표시됩니다.
+- **fetchbook**: shared agent rules, skills, hooks and code review procedures. When a mistake recurs, the shared rules are revised, and the changes are distributed to each repository as pull requests.
+  > 여러 프로젝트에 적용하는 공통 에이전트 규칙, 스킬, 훅과 코드 리뷰 절차를 관리합니다. 같은 실수가 반복되면 공통 규칙을 보완하고, 변경 사항을 각 저장소에 PR로 배포합니다.
+- **doghouse**: access control based on GitHub Apps. Each agent has its own App. Requests are validated, then sent to the GitHub API with a token limited to one repository and the permissions it needs. The App's name and icon appear on the agent's work.
+  > 에이전트마다 등록한 GitHub App을 기반으로 권한을 관리합니다. 요청을 검증한 뒤 대상 저장소와 권한을 제한한 토큰으로 GitHub API를 호출하며, 작업 기록에는 해당 App의 이름과 아이콘이 표시됩니다.
 
 <h3><img src="assets/head/focus.webp" width="100%" alt="Current Focus · 진행 중인 작업"></h3>
 
