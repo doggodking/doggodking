@@ -36,14 +36,14 @@ He may look lazy and spaced out, but when it comes to code, he works with divine
 <a href="https://doloccity.com"><img src="assets/doloc-city.webp" width="100%" alt="Doloc City home page with search, calendar, items, recipes, monsters and residents"></a>
 
 An unofficial guide to the game *Doloc Town*, launched on December 29, 2026 at [doloccity.com](https://doloccity.com). Its item and character data is extracted automatically from the game files, and a simulator lets players plan their farm layouts.
-> 게임 *Doloc Town*의 비공식 정보 사이트로, 2026년 12월 29일에 [doloccity.com](https://doloccity.com)을 오픈했습니다. 게임 파일에서 데이터를 자동으로 추출해 도감을 만들고, 농장 배치를 미리 구성하는 시뮬레이터도 개발했습니다.
+> 게임 *Doloc Town*의 비공식 정보 사이트로, 2026년 12월 29일에 [doloccity.com](https://doloccity.com)을 공개했습니다. 게임 파일에서 데이터를 자동으로 추출해 도감을 만들고, 농장 배치를 미리 구성하는 시뮬레이터도 개발했습니다.
 
 <sub>JavaScript, Python, Cloudflare Workers</sub>
 
 <a href="https://animdiary.app"><img src="assets/own/anim.webp" width="100%" alt="Anim Diary · Anim 다이어리"></a>
 
 **Anim Diary**: a diary app for couples. You revisit photos and notes of meals and places while exploring a lakeside village. It supports Korean, Chinese and English, and will launch at [animdiary.app](https://animdiary.app).
-> 식사와 방문 장소의 사진과 기록을 호숫가 마을을 탐색하며 조회하는 커플 다이어리 앱입니다. 한국어, 중국어, 영어를 지원하며 [출시를 준비하고 있습니다](https://animdiary.app).
+> 호숫가 마을을 탐색하며 식사와 방문 장소의 사진과 기록을 다시 볼 수 있는 커플 다이어리 앱입니다. 한국어, 중국어, 영어를 지원하며 [출시를 준비하고 있습니다](https://animdiary.app).
 
 <img src="assets/own/mbti.webp" width="100%" alt="Developer MBTI · 개발자 MBTI">
 
@@ -220,7 +220,7 @@ The client apps above are written in Swift and Objective-C. My own projects are 
 - [**gaesubang-app**](https://github.com/devlink-community/gaesubang-app): group study timer in Flutter
   > Flutter 그룹 스터디 타이머
 - [**royal-dart-bone**](https://github.com/doggodking/royal-dart-bone): reusable Dart snippets
-  > 재사용할 Dart 스니펫 모음
+  > 재사용 가능한 Dart 스니펫 모음
 - [**search_image**](https://github.com/doggodking/search_image): Flutter image search app built with MVVM and Clean Architecture
   > MVVM과 Clean Architecture로 만든 Flutter 이미지 검색 앱
 
